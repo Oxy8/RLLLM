@@ -1,0 +1,91 @@
+{
+  "settings": {
+    "root": "/home/estevan/Ambientes/rlllmf",
+    "api": {
+      "anthropic_api_key_configured": true,
+      "hf_token_configured": false
+    },
+    "judge": {
+      "model": "claude-haiku-5-5",
+      "rubric_path": "prompts/optimism.txt",
+      "max_tokens": 1024,
+      "concurrency": 2,
+      "timeout_seconds": 90,
+      "max_retries": 2,
+      "max_requests": 500,
+      "cache_path": ".cache/judge.sqlite3"
+    },
+    "data": {
+      "repo_id": "tatsu-lab/alpaca_farm",
+      "revision": "main",
+      "train_file": "alpaca_instructions/unlabeled.json",
+      "eval_file": "alpaca_instructions/val.json",
+      "output_dir": "data",
+      "train_samples": 1000,
+      "eval_samples": 100,
+      "max_prompt_tokens": 512
+    },
+    "training": {
+      "model": "Qwen/Qwen3.5-0.8B",
+      "revision": "main",
+      "output_dir": "runs/optimism",
+      "seed": 42,
+      "max_steps": 16,
+      "learning_rate": 1e-06,
+      "num_generations": 4,
+      "micro_batch_size": 4,
+      "gradient_accumulation_steps": 4,
+      "max_completion_length": 128,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "gradient_checkpointing": true,
+      "optimizer": "adamw_bnb_8bit",
+      "beta": 0.01,
+      "save_steps": 25,
+      "logging_steps": 1
+    },
+    "evaluation": {
+      "max_completion_length": 128,
+      "temperature": 0.8,
+      "top_p": 0.9
+    }
+  },
+  "hardware": {
+    "torch": "2.10.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_gib": 15.48,
+    "bf16_supported": true
+  },
+  "language_parameters": 752393024,
+  "all_language_parameters_trainable": true,
+  "resolved_model_revision": null,
+  "initial_model": "/home/estevan/Ambientes/rlllmf/runs/optimism-smoke/initial_model",
+  "data": {
+    "eval": {
+      "source_file": "alpaca_instructions/val.json",
+      "source_sha256": "0e4091924cafa087a9cef3e66578c32d2589ad27ef8818e4ce0cd636ec6936ff",
+      "selected": 100,
+      "requested": 100,
+      "duplicates": 0,
+      "too_long": 0
+    },
+    "train": {
+      "source_file": "alpaca_instructions/unlabeled.json",
+      "source_sha256": "f5b093992641ab1fa73f993d98b02a8e6a2edcd1f9424414413d1a3c6e19c640",
+      "selected": 1000,
+      "requested": 1000,
+      "duplicates": 0,
+      "too_long": 0
+    },
+    "repo_id": "tatsu-lab/alpaca_farm",
+    "revision": "main",
+    "tokenizer": "Qwen/Qwen3.5-0.8B",
+    "tokenizer_revision": "main",
+    "max_prompt_tokens": 512,
+    "seed": 42
+  },
+  "smoke_test": true,
+  "resume": null,
+  "judge_rubric_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893"
+}

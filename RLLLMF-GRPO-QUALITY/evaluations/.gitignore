@@ -1,0 +1,10 @@
+# Generated evaluation results, frozen inputs, caches, and worker state.
+**/*.json
+!experiments.json
+**/*.jsonl
+**/*.csv
+**/*.html
+**/*.sqlite3*
+**/*.log
+**/judge-rubric.txt
+.worker.lock

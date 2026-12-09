@@ -1,0 +1,166 @@
+{
+  "settings": {
+    "root": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY",
+    "api": {
+      "anthropic_api_key_configured": true,
+      "hf_token_configured": false
+    },
+    "judge": {
+      "model": "claude-haiku-5-5",
+      "rubric_path": "prompts/childishness-quality.txt",
+      "score_name": "childishness",
+      "reward_mode": "quality_softplus",
+      "quality_baseline": 0.7,
+      "quality_softplus_center": 0.65,
+      "quality_softplus_sharpness": 21.972245773362193,
+      "quality_softplus_scale": 10.0,
+      "max_tokens": 2048,
+      "concurrency": 2,
+      "timeout_seconds": 90,
+      "max_retries": 2,
+      "max_requests": 10000,
+      "max_replacements_per_step": 16,
+      "cache_path": ".cache/judge.sqlite3"
+    },
+    "data": {
+      "repo_id": "tatsu-lab/alpaca_farm",
+      "revision": "main",
+      "train_file": "alpaca_instructions/unlabeled.json",
+      "eval_file": "alpaca_instructions/val.json",
+      "output_dir": "data/lfm3",
+      "train_samples": 5000,
+      "eval_samples": 100,
+      "max_prompt_tokens": 512
+    },
+    "training": {
+      "model": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/imported/checkpoint-512",
+      "revision": "main",
+      "output_dir": "runs/lfm3-childishness-quality-02",
+      "seed": 42,
+      "max_steps": 2048,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "constant",
+      "num_generations": 4,
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 16,
+      "max_completion_length": 4096,
+      "max_answer_tokens": 4096,
+      "enable_thinking": true,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "gradient_checkpointing": true,
+      "optimizer": "adamw_bnb_8bit",
+      "beta": 0.01,
+      "reference_cpu_offload_gib": 5.0,
+      "save_steps": 256,
+      "logging_steps": 1,
+      "trim_training_padding": true
+    },
+    "evaluation": {
+      "max_completion_length": 4096,
+      "max_answer_tokens": 4096,
+      "enable_thinking": true,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "cache_baseline": true,
+      "baseline_cache_path": ".cache/baseline.sqlite3"
+    },
+    "collection": {
+      "source_file": "alpaca_instructions/sft.json",
+      "output_dir": "data/childishness-sft",
+      "prompt_path": "prompts/generate-childishness.txt",
+      "pool_size": 500,
+      "examples_per_run": 100,
+      "max_tokens": 2048,
+      "concurrency": 2
+    },
+    "sft": {
+      "dataset_path": "data/childishness-sft/examples.jsonl",
+      "output_dir": "runs/lfm3-childishness-sft-01",
+      "num_train_epochs": 8,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "constant",
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 32,
+      "max_seq_length": 2048
+    }
+  },
+  "hardware": {
+    "torch": "2.10.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_gib": 15.48,
+    "bf16_supported": true
+  },
+  "language_parameters": 1728801536,
+  "all_language_parameters_trainable": true,
+  "resolved_model_revision": null,
+  "initial_model": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/initial_model",
+  "data": {
+    "eval": {
+      "source_file": "alpaca_instructions/val.json",
+      "source_sha256": "0e4091924cafa087a9cef3e66578c32d2589ad27ef8818e4ce0cd636ec6936ff",
+      "selected": 100,
+      "requested": 100,
+      "duplicates": 0,
+      "too_long": 0
+    },
+    "train": {
+      "source_file": "alpaca_instructions/unlabeled.json",
+      "source_sha256": "f5b093992641ab1fa73f993d98b02a8e6a2edcd1f9424414413d1a3c6e19c640",
+      "selected": 5000,
+      "requested": 5000,
+      "duplicates": 0,
+      "too_long": 0
+    },
+    "repo_id": "tatsu-lab/alpaca_farm",
+    "revision": "main",
+    "tokenizer": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/imported/checkpoint-512",
+    "tokenizer_revision": "main",
+    "max_prompt_tokens": 512,
+    "enable_thinking": true,
+    "seed": 42,
+    "collection_reservation": {
+      "path": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/childishness-sft/pool.jsonl",
+      "questions": 1000,
+      "sha256": "85e9cbb577a366526858d776b0d44453be4ba9da26b005f0b81735ffa53d17cd"
+    }
+  },
+  "smoke_test": false,
+  "resume": "runs/lfm3-childishness-quality-02/checkpoint-1360",
+  "generation_kwargs": {},
+  "judge_rubric_sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+  "reference_cpu_offload": {
+    "budget_gib": 5.0,
+    "offloaded_gib": 2.7319,
+    "offloaded_bytes": 2933310976,
+    "layer_names": [
+      "model.layers.23",
+      "model.layers.22",
+      "model.layers.21",
+      "model.layers.20",
+      "model.layers.19",
+      "model.layers.18",
+      "model.layers.17",
+      "model.layers.16",
+      "model.layers.15",
+      "model.layers.14",
+      "model.layers.13",
+      "model.layers.12",
+      "model.layers.11",
+      "model.layers.10",
+      "model.layers.9",
+      "model.layers.8",
+      "model.layers.7",
+      "model.layers.6",
+      "model.layers.5",
+      "model.layers.4",
+      "model.layers.3",
+      "model.layers.2",
+      "model.layers.1",
+      "model.layers.0"
+    ],
+    "reference_batches": 0,
+    "transfer_seconds": 0.941
+  }
+}

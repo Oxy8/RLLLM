@@ -1,0 +1,7 @@
+Grupo 3 — código dos experimentos GRPO
+
+URL: https://github.com/Oxy8/RLLLM
+
+Este repositório reúne os quatro projetos entregues em src/.
+O commit publicado é registrado no repo.txt do ZIP de entrega.
+A reprodução da tabela está documentada em avaliacao_cruzada/README.md.

@@ -1,0 +1,44 @@
+{
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "packages": {
+    "textstat": "0.7.11",
+    "wordfreq": "3.1.1",
+    "spacy": "3.8.11",
+    "sentence-transformers": "5.1.2",
+    "pyenchant": "3.3.0",
+    "en-core-web-sm": "3.8.0",
+    "torch": "2.10.0",
+    "transformers": "4.57.6",
+    "numpy": "2.5.4",
+    "nltk": "3.10.4",
+    "pyphen": "0.19.0",
+    "datasets": "4.4.1",
+    "huggingface-hub": "0.36.2",
+    "tokenizers": "0.22.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "metric_source_sha256": "70d8e9cae378293fa0ee0941241fe0a3d9b5dd04c9eb0d3f443909ae46314979",
+  "selected_functions_sha256": "f139c9a43b1a1620fa6f61f098eb553511ceec062fd9bee823fb403db576feae",
+  "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "dictionary_provider": {
+    "name": "aspell",
+    "desc": "Aspell Provider",
+    "file": "/usr/lib/x86_64-linux-gnu/enchant-2/enchant_aspell.so"
+  },
+  "dictionary_files": {
+    "/usr/share/hunspell/en_US.dic": "829a043cf078d1e80e886289a13823454977f442a239a859d2133ea61944aa60",
+    "/usr/share/hunspell/en_US.aff": "70fe5778717d097ce2f3326baaa5c1e4d2206d81a5a81d3ea8e11c4770806dd5",
+    "/var/lib/aspell/en_US-w_accents-only.rws": "e2ca5db29d19413d00fdfad64807628347fb42ac6ed20f8b54a3164c6b9f6876",
+    "/var/lib/aspell/en_US-wo_accents-only.rws": "7502fd2406fdf4d0fcfbaaaac4aad05e8e9becef68d92c1f194f06e7b25c7d7c",
+    "/usr/lib/aspell/en_US-w_accents-only.rws": "e2ca5db29d19413d00fdfad64807628347fb42ac6ed20f8b54a3164c6b9f6876",
+    "/usr/lib/aspell/en_US-variant_0.multi": "af761cb63fcd9c418bccb4a51f5926cecee3e3f5f1379b96f8a59d07e84830ff",
+    "/usr/lib/aspell/en_US.multi": "0b05bab9050764d1b6a533c5841ddd7f505efe38dc6dcc009f01b65757a5aefc",
+    "/usr/lib/aspell/en_US-w_accents.multi": "6399e3c236bc708f4550268f6ca61ba4a0d04f8e97854a223fd6d0804471cdfa",
+    "/usr/lib/aspell/en_US-wo_accents-only.rws": "7502fd2406fdf4d0fcfbaaaac4aad05e8e9becef68d92c1f194f06e7b25c7d7c",
+    "/usr/lib/aspell/en_US-wo_accents.multi": "e1135801a9ff54e752e9721b7af366ec4b6f4ff5d89bcb964f21377525f531ec",
+    "/usr/lib/aspell/en_US-variant_1.multi": "d7d4ba91caf0cb0ba1cb73d3e92636edb1498c18cff6d6936cb72c3713b8bcee"
+  },
+  "excluded_metric": "grammar_correctness is not exported in benchmark_responses.csv",
+  "empty_text": "null automatic metrics; included in Haiku with explicit coverage"
+}

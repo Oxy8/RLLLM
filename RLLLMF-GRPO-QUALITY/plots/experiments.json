@@ -1,0 +1,110 @@
+{
+  "childishness-quality-2560": {
+    "title": "Childishness + task quality",
+    "objective": "childishness",
+    "expected_steps": 2560,
+    "quality_start_after": 512,
+    "segments": [
+      {
+        "run": "../RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02",
+        "state": "checkpoint-512/trainer_state.json",
+        "first": 1,
+        "last": 512,
+        "offset": 0,
+        "quality": false
+      },
+      {
+        "run": "runs/lfm3-childishness-quality-02",
+        "state": "trainer_state.json",
+        "first": 1,
+        "last": 2048,
+        "offset": 512,
+        "quality": true
+      }
+    ],
+    "quality_backfill": "runs/audits/plots-quality-childishness-2560/quality.jsonl"
+  },
+  "childishness-only-1536": {
+    "title": "Childishness after SFT, without quality reward",
+    "objective": "childishness",
+    "expected_steps": 1536,
+    "segments": [
+      {
+        "run": "../RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02",
+        "state": "checkpoint-1024/trainer_state.json",
+        "first": 1,
+        "last": 1024,
+        "offset": 0,
+        "quality": false
+      },
+      {
+        "run": "../RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02",
+        "state": "trainer_state.json",
+        "first": 1025,
+        "last": 1536,
+        "offset": 0,
+        "quality": false
+      }
+    ]
+  },
+  "conciseness": {
+    "title": "Conciseness",
+    "objective": "conciseness",
+    "expected_steps": 512,
+    "segments": [
+      {
+        "run": "../RLLLMF-GRPO/runs/conciseness-01",
+        "state": "trainer_state.json",
+        "first": 1,
+        "last": 512,
+        "offset": 0,
+        "quality": false
+      }
+    ]
+  },
+  "childishness-before-sft": {
+    "title": "Childishness before SFT",
+    "objective": "childishness",
+    "expected_steps": 512,
+    "segments": [
+      {
+        "run": "../RLLLMF-GRPO/runs/lfm3-childishness-01",
+        "state": "trainer_state.json",
+        "first": 1,
+        "last": 512,
+        "offset": 0,
+        "quality": false
+      }
+    ]
+  },
+  "simplicity": {
+    "title": "Simplicity + task quality",
+    "objective": "simplicity",
+    "expected_steps": 1024,
+    "segments": [
+      {
+        "run": "runs/lfm3-simplicity-01",
+        "state": "trainer_state.json",
+        "first": 1,
+        "last": 1024,
+        "offset": 0,
+        "quality": true
+      }
+    ]
+  },
+  "erudition": {
+    "title": "Erudition + task quality",
+    "objective": "erudition",
+    "expected_steps": null,
+    "segments": [
+      {
+        "run": "runs/lfm3-erudition-01",
+        "state": "trainer_state.json",
+        "first": 1,
+        "last": null,
+        "offset": 0,
+        "quality": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "review_type": "Partial assistant spot-check, not a comprehensive correctness or style evaluation",
+  "dataset_records": 100,
+  "starting_with_ooh": 48,
+  "issues": [
+    {
+      "prompt_id": "e1e096de57e566dcf1f69a3ecb1015b62ef9f7bfa63d7c913565022a4ffcf5e4",
+      "finding": "Spot-check: the answer is two sentences despite an explicit one-sentence constraint. Review/revise before SFT."
+    },
+    {
+      "prompt_id": "3ab09f56a9df52bed3af230cf89bb7303f493a3c2b770dd528813978b9dfab71",
+      "finding": "Spot-check: the answer adds invented events and multiple variants rather than simply revising the supplied sentence."
+    }
+  ],
+  "action": "Generated records were preserved unchanged; review before supervised training."
+}

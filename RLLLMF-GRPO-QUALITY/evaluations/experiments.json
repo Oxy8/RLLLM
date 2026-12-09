@@ -1,0 +1,44 @@
+{
+  "childishness-quality-2560": {
+    "title": "Childishness + task quality",
+    "run": "runs/lfm3-childishness-quality-02",
+    "trained": "runs/lfm3-childishness-quality-02/final",
+    "baseline": "../RLLLMF-GRPO/runs/conciseness-01/initial_model",
+    "dataset": "alpacafarm"
+  },
+  "childishness-only-1536": {
+    "title": "Childishness after SFT, without quality reward",
+    "run": "../RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02",
+    "trained": "../RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/final",
+    "baseline": "../RLLLMF-GRPO/runs/conciseness-01/initial_model",
+    "dataset": "alpacafarm"
+  },
+  "conciseness": {
+    "title": "Conciseness",
+    "run": "../RLLLMF-GRPO/runs/conciseness-01",
+    "trained": "../RLLLMF-GRPO/runs/conciseness-01/final",
+    "baseline": "../RLLLMF-GRPO/runs/conciseness-01/initial_model",
+    "dataset": "alpacafarm"
+  },
+  "childishness-before-sft": {
+    "title": "Childishness before SFT",
+    "run": "../RLLLMF-GRPO/runs/lfm3-childishness-01",
+    "trained": "../RLLLMF-GRPO/runs/lfm3-childishness-01/final",
+    "baseline": "../RLLLMF-GRPO/runs/conciseness-01/initial_model",
+    "dataset": "alpacafarm"
+  },
+  "simplicity": {
+    "title": "Simplicity + task quality",
+    "run": "runs/lfm3-simplicity-01",
+    "trained": "runs/lfm3-simplicity-01/final",
+    "baseline": "../RLLLMF-GRPO/runs/conciseness-01/initial_model",
+    "dataset": "sciq"
+  },
+  "erudition": {
+    "title": "Erudition + task quality",
+    "run": "runs/lfm3-erudition-01",
+    "trained": "runs/lfm3-erudition-01/final",
+    "baseline": "../RLLLMF-GRPO/runs/conciseness-01/initial_model",
+    "dataset": "sciq"
+  }
+}

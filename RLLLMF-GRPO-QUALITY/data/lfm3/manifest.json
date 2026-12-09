@@ -1,0 +1,30 @@
+{
+  "eval": {
+    "source_file": "alpaca_instructions/val.json",
+    "source_sha256": "0e4091924cafa087a9cef3e66578c32d2589ad27ef8818e4ce0cd636ec6936ff",
+    "selected": 100,
+    "requested": 100,
+    "duplicates": 0,
+    "too_long": 0
+  },
+  "train": {
+    "source_file": "alpaca_instructions/unlabeled.json",
+    "source_sha256": "f5b093992641ab1fa73f993d98b02a8e6a2edcd1f9424414413d1a3c6e19c640",
+    "selected": 5000,
+    "requested": 5000,
+    "duplicates": 0,
+    "too_long": 0
+  },
+  "repo_id": "tatsu-lab/alpaca_farm",
+  "revision": "main",
+  "tokenizer": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/imported/checkpoint-512",
+  "tokenizer_revision": "main",
+  "max_prompt_tokens": 512,
+  "enable_thinking": true,
+  "seed": 42,
+  "collection_reservation": {
+    "path": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/childishness-sft/pool.jsonl",
+    "questions": 1000,
+    "sha256": "85e9cbb577a366526858d776b0d44453be4ba9da26b005f0b81735ffa53d17cd"
+  }
+}

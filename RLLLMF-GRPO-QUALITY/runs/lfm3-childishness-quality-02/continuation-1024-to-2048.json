@@ -1,0 +1,24 @@
+{
+  "starting_checkpoint": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/checkpoint-1024",
+  "resume_local_step": 1024,
+  "target_local_step": 2048,
+  "additional_updates": 1024,
+  "lineage_offset": 512,
+  "starting_lineage_step": 1536,
+  "target_lineage_step": 2560,
+  "rubric_path": "prompts/childishness-quality.txt",
+  "reward_mode": "quality_softplus",
+  "quality_softplus_center": 0.65,
+  "quality_softplus_sharpness": 21.972245773362193,
+  "quality_softplus_scale": 10.0,
+  "save_steps": 256,
+  "keep_older_checkpoints": true,
+  "previous_judge_usage": {
+    "api_requests": 4084,
+    "cache_hits": 12,
+    "input_tokens": 15686907,
+    "output_tokens": 1968962
+  },
+  "command": "scripts/container-python -m rlllmf train --resume runs/lfm3-childishness-quality-02/checkpoint-1024 --output runs/lfm3-childishness-quality-02",
+  "status": "Prepared only; training not started"
+}

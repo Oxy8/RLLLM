@@ -1,0 +1,75 @@
+# Inference-only cross-evaluation; the existing training experiments are unchanged.
+name = "cross-experiment-01"
+output = "runs/cross-experiment-01"
+csv = "/home/estevan/Downloads/benchmark_responses.csv"
+metric_source = "/home/estevan/Ambientes/minimal_grpo/grpo_flesch_optimized.py"
+expected_questions = 100
+
+[generation]
+seed = 42
+temperature = 0.0
+top_p = 1.0
+max_completion_length = 4096
+max_answer_tokens = 4096
+enable_thinking = true
+
+[judge]
+max_tokens = 2048
+concurrency = 4
+max_requests = 1000
+max_retries = 2
+reward_mode = "quality_softplus"
+quality_softplus_center = 0.65
+quality_softplus_sharpness = 21.972245773362193
+quality_softplus_scale = 10.0
+
+[metrics]
+embedding_revision = "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+
+[models.exp1_base]
+experiment = 1
+label = "Qwen original"
+csv_prefix = "base"
+baseline = "exp1_base"
+
+[models.exp1_simple]
+experiment = 1
+label = "Qwen simples"
+csv_prefix = "simple"
+baseline = "exp1_base"
+
+[models.exp1_erudite]
+experiment = 1
+label = "Qwen erudito"
+csv_prefix = "erudite"
+baseline = "exp1_base"
+
+[models.exp2_base]
+experiment = 2
+label = "LFM original"
+path = "../RLLLMF-GRPO/runs/conciseness-01/initial_model"
+baseline = "exp2_base"
+
+[models.exp2_simple]
+experiment = 2
+label = "LFM simples"
+path = "runs/lfm3-simplicity-01/final"
+training_run = "runs/lfm3-simplicity-01"
+baseline = "exp2_base"
+
+[models.exp2_erudite]
+experiment = 2
+label = "LFM erudito"
+path = "runs/lfm3-erudition-01/final"
+training_run = "runs/lfm3-erudition-01"
+baseline = "exp2_base"
+
+[objectives.simplicity]
+label = "Simplicidade"
+rubric = "runs/lfm3-simplicity-01/judge-rubric.txt"
+models = ["exp1_base", "exp1_simple", "exp2_base", "exp2_simple"]
+
+[objectives.erudition]
+label = "Erudição"
+rubric = "runs/lfm3-erudition-01/judge-rubric.txt"
+models = ["exp1_base", "exp1_erudite", "exp2_base", "exp2_erudite"]

@@ -1,0 +1,369 @@
+\documentclass{article}
+
+\usepackage{PRIMEarxiv}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{icomma}
+\usepackage{array}
+\usepackage[numbers]{natbib}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,babel}
+\graphicspath{{media/}}
+% Keep the final results figure together and before the conclusion.
+\makeatletter
+\newcommand{\paperfigurecaption}{\def\@captype{figure}\caption}
+\makeatother
+
+%==============================================================================
+% Comandos e pacotes próprios, adicionados para este artigo
+\usepackage{xcolor}
+\usepackage{soulutf8}   % XeLaTeX-safe patch for soul
+\usepackage{soul}
+\renewcommand{\colorbox}[2]{\colorlet{tmpcolor}{#1}\sethlcolor{tmpcolor}\hl{#2}}
+\definecolor{winered}{rgb}{0.8, 0.0, 0.13}
+\usepackage[xcolor, defaultcolor=winered]{changes}
+\newcommand{\doubt}[1]{\highlight{#1}}
+\usepackage[most]{tcolorbox}   % in preamble
+
+\usepackage{hyperref} 
+%==============================================================================
+
+\hypersetup{colorlinks=true, linkcolor=black, citecolor=teal!70!black, urlcolor=teal!70!black,
+  pdftitle={GRPO para direcionar o comportamento de LLMs pequenos}}
+
+% Cabeçalho (como no template arXiv/PRIME AI)
+\pagestyle{fancy}
+\thispagestyle{empty}
+\rhead{\textit{ }}
+\fancyhead[LO]{GRPO: métricas automáticas versus LLM como juiz}
+
+\renewcommand{\keywordname}{{\bfseries\emph{Palavras-chave}}}
+
+%% Título
+\title{GRPO para direcionar o comportamento de LLMs pequenos:\\
+métricas automáticas versus LLM como juiz}
+
+% Complete com nomes completos, e-mails e demais integrantes do grupo.
+\author{
+  Eduardo Eberhardt Pereira \\
+  Universidade Federal do Rio Grande do Sul \\
+  Porto Alegre, RS, Brasil \\
+  \And
+  Estevan Zanetti Kuster \\
+  Universidade Federal do Rio Grande do Sul \\
+  Porto Alegre, RS, Brasil \\
+  \And
+  Lucas Hoss \\
+  Universidade Federal do Rio Grande do Sul \\
+  Porto Alegre, RS, Brasil \\
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+O \textit{Group Relative Policy Optimization} (GRPO) dispensa o modelo crítico ao comparar várias respostas para a mesma pergunta, reduzindo a memória necessária ao aprendizado por reforço. Investigamos o direcionamento de estilo em LLMs pequenos sem avaliações humanas de estilo, comparando duas fontes de recompensa. No Experimento~1, o Qwen2.5-0.5B-Instruct foi treinado para registros erudito e simples com métricas automáticas: a legibilidade de Flesch foi de 40,0 para 21,3 e 74,2, mas surgiram frases-molde (\textit{reward hacking}) e perda de fidelidade à referência. No Experimento~2, o LFM3-1.7B recebeu notas do Claude Haiku. Na concisão, o comprimento médio das respostas de treino caiu 57\%; a nota de fala infantil aumentou após aprendizado supervisionado seguido de GRPO. Simplicidade e erudição foram treinadas por 1.024 atualizações cada, com penalidade explícita de qualidade. A simplicidade e a fala infantil sem essa penalidade apresentaram queda de desempenho no fim do treino, acompanhada de aumento de entropia, sem causa determinada. Os resultados indicam que os ganhos de estilo variam entre objetivos e podem coexistir com perdas de qualidade e deterioração tardia, inclusive com avaliação explícita da tarefa.
+\end{abstract}
+
+\keywords{Aprendizado por reforço \and GRPO \and LLM como juiz \and \textit{Reward hacking}}
+
+%===================================================================
+\section{Introdução}
+
+Com o surgimento de modelos de geração de texto, naturalmente surgiu o interesse em manipular o estilo do texto gerado por esses modelos, tarefa que ficou conhecida como \textit{Text Style Transfer}, ou transferência de estilo textual \cite{fu2018style, yang2018unsupervised}. Muitos estudos reparam na complexidade das respostas geradas pelos \textit{Large Language Models} (LLMs), e proopõe um estilo textual simplificado, mais abrangente para crianças e para um público geral.
+
+Estudos iniciais na área eram muito dependentes em redes adversariais treinadas com dados paralelos, isto é, textos que tinham versões em múltiplos estilos. A ideia era que um modelo de linguagem fosse capaz de mapear um estilo para o outro, como em uma tarefa de tradução. 
+
+Conforme os modelos evoluíam, as aplicações passaram a ser capazes de realizar fine-tuning em um modelo pré-treinado utilizando apenas o corpus no estilo desejado, sem perder a essência do conteúdo \cite{lai-etal-2021-thank, liu-etal-2024-authorship, wang-clark-2024-simplifying, cohen-etal-2026-simplifythis}. Técnicas de aprendizado por reforço se tornaram caminhos interessantes para fazer essa transferência do estilo textual.
+
+O \textit{Group Relative Policy Optimization} (GRPO) é um método de Aprendizado por Reforço que, em relação a métodos ator-crítico como o Proximal Policy Optimization (PPO), dispensa o modelo crítico ao comparar várias respostas para a mesma pergunta. Isso reduz o uso de memória e viabiliza o treinamento de LLMs pequenos em hardware doméstico.
+
+Outra dificuldade nesta tarefa é medir a qualidade da tranferência. Utilizando dados paralelos, é possível fazer uso de métricas como BLEU e ROUGE para definir o quão próximo do ground-truth o texto gerado ficou. No entanto, quando o aprendizado não possui um ground-truth fixo, como em aprendizado por reforço, é mais difícil medir a qualidade da resposta. Em ambas situações, há ainda o fator do conteúdo da resposta. 
+
+Por exemplo, o modelo pode ter gerado algo muito longe do ground-truth, mas ter mantido o estilo de certa forma similar e ter mantido a coerência do conteúdo da resposta. Em contrapartida, a resposta gerada pode ter múltiplas intersecções léxicas com a resposta de referência, mas as poucas diferenças alterarem completamente a semântica da resposta.
+
+Este trabalho investiga o uso de GRPO para direcionar o comportamento de LLMs pequenos, de 0,5 a 1,7 bilhão de parâmetros, quanto ao estilo dos textos gerados. Foram conduzidos dois experimentos principais: o primeiro utiliza métricas automáticas de legibilidade, vocabulário e similaridade; o segundo utiliza um LLM maior como juiz, com objetivos descritos em rubricas. Além de retomar simplicidade e erudição, o segundo explora otimismo, concisão e fala infantil, permitindo examinar o aprendizado do estilo e as limitações da recompensa.
+
+%====================================       ===============================
+\section{Trabalhos relacionados}
+
+Quando se utiliza aprendizado por reforço para a tarefa de \textit{Text Style Transfer} com modelos generativos, múltiplas variáveis entram em questão. A técnica utilizada, a função de objetivo, o dataset de referência (quando aplicável), e o modelo base utilizado são todas variáveis importantes e que interagem entre si para garantir o sucesso do processo. Esta seção irá abordar como algumas dessas questões são encontradas na literatura.
+
+A tabela \autoref{tab:trabalhos-relacionados} reúne trabalhos sobre simplificação e outros estilos textuais, situando o uso de GRPO neste estudo.
+
+\begin{table}[ht]
+  \centering
+  \small
+  \caption{Trabalhos relacionados e técnicas de ajuste fino}
+  \label{tab:trabalhos-relacionados}
+  \begin{tabular}{lc>{\raggedright\arraybackslash}p{5.5cm}l}
+    \toprule
+    \textbf{Artigo} & \textbf{Ano} & \textbf{Técnica} & \textbf{Tarefa} \\
+    \midrule
+    \citet{lai-etal-2021-thank} & 2021 & aprendizado supervisionado + recompensa & Simplificação \\[4pt]
+    \citet{liu-etal-2024-authorship} & 2024 & aprendizado supervisionado, modelo de recompensas e PPO & Estilo de Autor \\[4pt]
+    \citet{wang-clark-2024-simplifying} & 2024 & aprendizado supervisionado & Simplificação \\[4pt]
+    \citet{kumar-etal-2026-persa} & 2026 & RLHF & Estilo personalizado por usuário \\[4pt]
+    \citet{cohen-etal-2026-simplifythis} & 2026 & aprendizado supervisionado & Simplificação \\[4pt]
+    \citet{hubarava-gao-2026-taming} & 2026 & aprendizado supervisionado & Simplificação \\[4pt]
+    \citet{liu-etal-2026-capturing} & 2026 & GRPO & Estilo de autor \\[4pt]
+    Este trabalho & - & GRPO & Simplificação \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+O aprendizado supervisionado depende de exemplos que representem o comportamento desejado. Esses exemplos podem ser produzidos por um modelo maior, como fazemos para fala infantil. No RL, o sinal é fornecido por uma função de recompensa, cuja adequação aos objetivos também precisa ser avaliada.
+
+O método mais tradicional para fine-tuning de modelos de linguagem usando aprendizado por reforço é o RLHF \cite{ouyang2022training}. O InstructGPT consolidou o RLHF em três etapas: aprendizado supervisionado com demonstrações humanas, treino de um modelo de recompensa com comparações humanas e otimização com PPO, usando um crítico para estimar a vantagem e uma penalidade de KL em relação ao modelo após o aprendizado supervisionado. Embora seja um método de aprendizado por reforço, é visível que ele ainda mantém a alta dependência de um dataset consolidado, além de depender fortemente da interação humana. Não obstante, o método utiliza um ator, um crítico, um modelo de recompensas e uma cópia congelada da política original para o cálculo do KL, o que faz mesmo um modelo pequeno exigir significativa memória de GPU no treinamento. 
+
+A inicialização por demonstrações pode fornecer à política comportamentos que o RL depois refina. No InstructGPT, a política de RL parte do modelo após o aprendizado supervisionado \cite{ouyang2022training}. O DeepSeek-R1 também aplica aprendizado supervisionado antes do RL para orientar o formato das respostas e melhorar sua legibilidade \cite{deepseek2025r1}. Esse princípio motiva o uso de aprendizado supervisionado para aumentar a chance de amostrar o comportamento desejado. Não implica que o aprendizado supervisionado seja sempre necessário; o próprio DeepSeek-R1-Zero apresenta aprendizado por RL sem essa etapa.
+
+O DeepSeekMath~\citep{shao2024deepseekmath} propôs o GRPO, que substitui o crítico pela média das recompensas de um grupo de respostas à mesma pergunta (64 respostas por pergunta no artigo original), o que viabiliza o treinamento em hardware doméstico com modelos menores.
+
+%===================================================================
+\section{Metodologia}
+
+A metodologia deste estudo utiliza o GRPO junto com duas funções de objetivo, uma para cada experimento. A primeiro experimento faz uso exclusivamente de métricas de PLN para verificar a complexidade do texto, enquanto a segunda métrica usa um juiz de LLM para avaliar o alinhamento da resposta com o objetivo central. Para cada pergunta $q$, a política gera $G$ respostas, cada uma com recompensa $r_i$, e a vantagem é a recompensa normalizada dentro do grupo, conforme demonstrado na \autoref{eq:vantagem} \cite{shao2024deepseekmath}.
+\begin{equation}
+\hat{A}_i = \frac{r_i - \text{média}(r_1,\dots,r_G)}{\text{desvio}(r_1,\dots,r_G) + \delta}.
+\label{eq:vantagem}
+\end{equation}
+A atualização maximiza o objetivo ponderado pela vantagem $\hat A_i$, menos $\beta$ vezes a divergência KL em relação à política inicial congelada. Se as $G$ respostas recebem a mesma nota, todas as vantagens são zero e o grupo não fornece gradiente de recompensa. O gradiente de recompensa depende, portanto, das diferenças de nota dentro do grupo, reforçando as respostas de maior recompensa. A \autoref{fig:pipeline} resume o laço de treino.
+
+\begin{figure}[thb]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  caixa/.style={draw=black!55, rounded corners=2pt, align=center, inner sep=4pt, minimum height=10mm, fill=white},
+  seta/.style={-{Stealth[length=2mm]}, semithick, black!70},
+]
+\node[caixa] (q) at (0,0) {Pergunta\\$q$};
+\node[caixa] (pol) at (2.9,0) {Política\\$\pi_\theta$};
+\node[caixa] (resp) at (6.1,0) {$G$ respostas\\$o_1,\dots,o_G$};
+\node[caixa, fill=orange!10, text width=44mm] (met) at (11.2,0.78) {\textbf{Exp.~1: métricas}\\{\footnotesize Flesch, raridade, cosseno, gramática}};
+\node[caixa, fill=teal!10, text width=44mm] (juiz) at (11.2,-0.78) {\textbf{Exp.~2: LLM como juiz}\\{\footnotesize Claude Haiku + rubrica, nota em $[0,1]$}};
+\node[draw=black!40, dashed, rounded corners=3pt, inner sep=5pt, fit=(met)(juiz)] (rec) {};
+\node[caixa] (adv) at (7.4,-3.0) {Vantagem relativa ao grupo\\$\hat A_i$ (Eq.~\ref{eq:vantagem})};
+\node[caixa] (upd) at (2.9,-3.0) {Atualização\\{\footnotesize clip + penalidade KL}};
+\node[caixa, fill=black!5] (ref) at (-0.3,-3.0) {Referência\\$\pi_{\text{ref}}$ congelada};
+\draw[seta] (q) -- (pol);
+\draw[seta] (pol) -- (resp);
+\draw[seta] (resp.east) -- (met.west);
+\draw[seta] (resp.east) -- (juiz.west);
+\draw[seta] (rec.south) |- node[pos=0.25, right, font=\footnotesize] {recompensa $r_i$} (adv.east);
+\draw[seta] (adv) -- (upd);
+\draw[seta] (ref) -- node[above, font=\footnotesize] {KL} (upd);
+\draw[seta] (upd.north) -- node[right, font=\footnotesize] {atualiza $\theta$} (pol.south);
+\end{tikzpicture}
+\caption{Laço de treino do GRPO com as duas fontes de recompensa.}
+\label{fig:pipeline}
+\end{figure}
+
+
+
+
+\subsection{Experimento 1: métricas de PLN}
+
+O primeiro experimento usou o modelo Qwen2.5-0.5B-Instruct usando 200 perguntas do SciQ para o treinamento e 100 perguntas do mesmo dataset para avaliação. Dois modelos, um erudito e um simples, foram treinados separadamente a partir do original. A recompensa foi calculada utilizando a fórmula definida em \autoref{eq:recompensa-metricas}.
+
+\begin{equation}
+R(y) = 0{,}25\,\tilde F(y) + 0{,}70\,S(y) + 0{,}05\,R_{\text{gram}}(y),
+\label{eq:recompensa-metricas}
+\end{equation}
+
+A função de objetivo utiliza $\tilde F$, que é a similaridade de cosseno entre os \textit{embeddings} (extraídos com o modelo MiniLM) da resposta e da referência, truncada em $-1$ quando não passa de um limiar $\tau = 0{,}35$. Esse componente existe para tentar manter a qualidade das respostas enquanto transfere o estilo.
+
+$S$ é o termo que define o estilo textual. Ele combina duas métricas de PLN, Flesch Reading Ease (FRE) e a frequência logaritmica de Zipf. FRE é uma escala de 0 a 100 que mensura o quão legível um texto é, sendo 0 algo muito erudito e acadêmico, e 100 um texto que qualquer pessoa alfabetizada consegue ler. Ao invés de simplesmente maximizar (para o modelo simples) e minimizar (para o modelo erudito) o valor, foi utilizada uma curva que gera uma recompensa relativa à proximidade de um alvo, escolhido como 30 para o modelo erudito e 80 para o modelo simples. Isso foi feito para buscar valores mais naturais na escrita humana e evitar reward hacking. As curvas são apresentadas na \autoref{fig:fleschreadingease}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{media/Reading ease.png}
+\caption{Curvas de recompensa por FRE. (a) Modelo erudito; (b) Modelo simples.}
+\label{fig:fleschreadingease}
+\end{figure}
+
+A segunda parte da métrica atribui uma recompensa com base na raridade média das palavras usadas, definida através de seu expoente na escala logaritmica da frequência Zipf. Dessa forma, termos raros são premiados para o modelo erudito, e termos comuns para o modelo simples. Assim sendo, $S = 0{,}7 \times \text{FRE} + 0{,}3 \times \text{ZIPF}$.
+
+$R_{\text{gram}}$ é um menos a taxa de erros gramaticais identificados pelo LanguageTool, biblioteca de corrreção ortográfica da linguagem Python. Esse mecanismo busca impedir a perda de corritude gramatical ao alinhar o estilo, evitando catastrophic forgetting. O GRPO foi implementado em PyTorch\footnote{Baseado na implementação em \url{https://github.com/ethanhe42/nanoRL}} usando a configuração apresentada na \autoref{tab:config}. A avaliação usa decodificação gulosa, com temperatura 0, e mede FRE, comprimento das palavras, e fidelidade.
+
+
+
+\subsection{Experimento 2: LLM como juiz}
+
+O LFM3-1.7B foi treinado em todos os parâmetros numa RTX 5060 Ti de 16~GB, com o \texttt{GRPOTrainer} do TRL, Adam de 8 bits e 16 respostas por atualização (Tabela~\ref{tab:config}). A perda é normalizada pelo número de tokens válidos do lote, conforme a formulação de DAPO \cite{yu2025dapo}. O Claude Haiku recebe a instrução e as respostas finais, anonimizadas e embaralhadas, sem o raciocínio local nem uma resposta de referência. Rubricas fixas atribuem notas absolutas de 0 a 1; não se exige um vencedor. A concisão avalia cumprimento da tarefa sem conteúdo dispensável; a fala infantil exige uma voz de criança concreta e brincalhona. Simplicidade e erudição avaliam, respectivamente, acessibilidade a leitores de 10--12 anos e registro científico acadêmico, sem confundir linguagem simples com personalidade infantil.
+
+Usamos 5.000 instruções de treino do AlpacaFarm para os objetivos gerais e 500 perguntas de treino do SciQ para cada registro científico, reservando 100 perguntas de teste por conjunto. Cada registro parte do LFM3 original e recebe 1.024 atualizações. O modelo inicial já é ajustado para seguir instruções, mas não recebe no prompt um pedido para adotar o estilo-alvo.
+
+Como o GRPO direto produziu pouco sinal para fala infantil, treinamos o LFM3 original por aprendizado supervisionado, com 1.000 respostas do Haiku durante 8 épocas. Depois, aplicamos GRPO em dois treinos: um sem penalidade de qualidade, com 1.536 atualizações, e outro em que a penalidade foi introduzida após 512 atualizações, seguindo até 2.560. As perguntas do aprendizado supervisionado são distintas das usadas no RL e na avaliação.
+
+Nos treinos com qualidade, o juiz retorna separadamente estilo $S$ e cumprimento da tarefa $Q$, incluindo correção, coerência e restrições explícitas. A recompensa é calculada localmente:
+\begin{equation}
+R(S,Q) = S - \frac{10}{k}\,\ln\!\left(1 + e^{\,k\,(0{,}65 - Q)}\right), \qquad k = \frac{\ln 3}{0{,}05},
+\label{eq:softplus}
+\end{equation}
+A forma e os parâmetros foram definidos empiricamente, sem busca sistemática; nos ensaios anteriores com recompensa multiplicativa, a nota de estilo avançou pouco. A nova curva torna a recompensa mais sensível a ganhos iguais em qualidade do que em estilo abaixo de $Q\approx0{,}75$, mas não impõe um piso de qualidade. $S$ representa simplicidade, erudição ou fala infantil; sem qualidade, usa-se apenas a nota do objetivo. O raciocínio entra no treino, mas não na avaliação do juiz, cujo limite é de 1.024 tokens finais nos treinos anteriores e 4.096 nos treinos com qualidade.
+
+Além das curvas de treino, comparamos respostas do original e do modelo final nas mesmas 50 perguntas não vistas por modelo, sem solicitar o estilo no prompt. A decodificação é gulosa no AlpacaFarm e usa temperatura 0,8 no SciQ, igual para os dois modelos de cada par. Os registros científicos recebem também a avaliação comum de 100 perguntas descrita na Seção~\ref{sec:cross-experiment}. O ensaio exploratório de otimismo usou 100 pares.
+
+\begin{table}[thb]
+\centering
+\caption{Comparação dos dois experimentos. As diferenças de modelo e protocolo impedem atribuir os resultados apenas à fonte da recompensa. No Experimento~2, o tempo soma os tempos por atualização.}
+\label{tab:config}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{5.2cm}>{\raggedright\arraybackslash}p{5.8cm}}
+\toprule
+ & Experimento 1 (métricas) & Experimento 2 (LLM como juiz) \\
+\midrule
+Modelo & Qwen2.5-0.5B-Instruct & LFM3-1.7B \\
+Recompensa & Métricas de estilo, fidelidade e gramática (Eq.~\ref{eq:recompensa-metricas}) & Rubrica de estilo; com qualidade, Eq.~\ref{eq:softplus} \\
+Respostas por pergunta ($G$) & 4 & 4 \\
+Perguntas por atualização & 1 & 4 \\
+Atualizações de RL & 200 por registro & 128 a 2.560 \\
+Taxa de aprendizado & $5\times10^{-6}$ & $5\times10^{-6}$ \\
+KL ($\beta$) e clip ($\varepsilon$) & 0,04 e 0,2 & 0,01 e 0,2 \\
+Geração no treino & até 80 tokens & até 4.096 tokens, com raciocínio \\
+Tempo de treino & cerca de 55~min por modelo & de cerca de 2~h~37~min a 41~h \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%===================================================================
+\section{Resultados e Discussões}
+
+\subsection{Experimento 1: métricas automáticas}
+
+Pelo FRE, os dois modelos se moveram na direção pretendida na maioria das perguntas: o erudito ficou mais difícil que o original em 90 das 100 perguntas, e o simples mais fácil em 99. Esse comportamento é demonstrado na \autoref{fig:flesch}. A fidelidade média, porém, caiu de 0,64 para 0,57 e 0,49, conforme apresentado na \autoref{tab:exp1}. 
+
+\begin{table}[thb]
+\centering
+\caption{Experimento 1: médias nas 100 perguntas de teste do SciQ.}
+\label{tab:exp1}
+\begin{tabular}{lccc}
+\toprule
+Modelo & FRE &  Compr. palavra & Fidelidade \\
+\midrule
+Original & 40,0 & 5,09 & 0,643 \\
+Erudito & 21,3 & 5,87 & 0,569 \\
+Simples & 74,2 & 4,42 & 0,489 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[thb]
+\centering
+\includegraphics[width=0.45\textwidth]{flesch_distribuicao.pdf}
+\caption{FRE de cada resposta de teste; barras pretas: medianas; linhas tracejadas: alvos da recompensa.}
+\label{fig:flesch}
+\end{figure}
+
+Embora as métricas de estilo se movam na direção pretendida, a leitura das respostas mostra padrões compatíveis com \textit{reward hacking}. O modelo erudito usa ``Clearly'' em todas as 100 respostas, 691 vezes no total, em fragmentos como ``Clearly important for\dots''. Essa repetição, acompanhada da queda de fidelidade, limita a interpretação da melhora nas métricas como uma transferência de estilo com preservação do conteúdo.
+
+No modelo simples, 96 das 100 respostas começam com um raciocínio sobre o próprio processo de resposta. A melhora do FRE coexistiu com a queda da fidelidade média de 0,643 para 0,489. Assim, o ganho de legibilidade medido coexistiu com menor similaridade média à referência.
+
+Os resultados mostram mudanças nos indicadores de estilo com menor fidelidade nos dois modelos. Não houve ablação que isolasse os efeitos do tamanho do modelo, da temperatura ou dos componentes da recompensa.
+
+\subsection{Experimento 2: LLM como juiz}
+
+Diante das limitações das métricas automáticas, investigamos se um juiz com rubricas conseguiria captar o estilo e o cumprimento da tarefa de forma mais direta. O modelo recebe quatro notas por pergunta, usadas pelo GRPO para reforçar diferenças dentro do grupo. Primeiro examinamos objetivos com e sem sinal de aprendizado; depois, os percursos com aprendizado supervisionado e penalidade de qualidade. A Tabela~\ref{tab:exp2} resume os treinos, e a Figura~\ref{fig:exp2} mostra sua evolução. As comparações entre janelas usam 64 atualizações em perguntas de treino variáveis, salvo indicação diferente.
+
+\begin{table}[thb]
+\centering
+\caption{Treinos do Experimento 2. As contagens são de atualizações de RL, sem incluir o aprendizado supervisionado.}
+\label{tab:exp2}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{1.7cm}>{\raggedright\arraybackslash}p{6.8cm}}
+\toprule
+Objetivo & Modelo inicial & Atualizações & Evidência principal \\
+\midrule
+Otimismo & original & 128 & Efeito pequeno no teste \\
+Simplicidade + $Q$ & original & 1.024 & Ganho inicial e deterioração tardia \\
+Erudição + $Q$ & original & 1.024 & Mudança modesta de registro no treino \\
+Concisão & original & 512 & Respostas menores; melhora no teste \\
+Fala infantil & original & 512 & Quase nenhum sinal de recompensa \\
+Fala infantil & após aprendizado supervisionado & 1.536 & Estilo cresce, mas recua no fim \\
+Fala infantil + $Q$ & após aprendizado supervisionado & 2.560 & Ganho de estilo com queda de qualidade no teste \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Registros científicos.} Na simplicidade, as notas melhoram inicialmente, mas o trecho final apresenta queda acentuada: entre as janelas 449--512 e 961--1.024, estilo cai de 0,84 para 0,48 e qualidade de 0,84 para 0,50; a entropia sobe de 0,67 para 5,26. A erudição apresenta mudança menor: entre as primeiras e últimas 64 atualizações, estilo passa de 0,74 para 0,79 e qualidade de 0,79 para 0,77, sem salto semelhante de entropia. A avaliação comum abaixo complementa essas curvas de treino com respostas às mesmas perguntas nos dois experimentos.
+
+\paragraph{Otimismo.} Após 128 atualizações, a nota média passou de 0,5675 para 0,5809 nos 100 pares de teste: houve aumento em 25, queda em 13 e empate em 62. O resultado indica uma mudança pequena nas notas desse objetivo, concentrada em parte das perguntas, sem demonstrar uma transformação ampla das respostas.
+
+\paragraph{Concisão.} O comprimento médio da resposta final caiu 57\% entre as primeiras e últimas 50 atualizações, e apenas 9,1\% dos grupos tiveram notas idênticas. No teste, a nota de concisão passou de 0,61 para 0,89, com aumento em 42 dos 50 pares e oito empates. A relevância julgada foi mantida ou aumentou em todos os pares. O ganho aparece, portanto, na maioria das perguntas, sem queda nesse indicador de tarefa.
+
+\paragraph{Fala infantil sem aprendizado supervisionado.} O treino direto terminou com 98,5\% de notas zero e 96,5\% de grupos empatados. Nesses grupos, todas as vantagens da Eq.~\eqref{eq:vantagem} se anulam: não há gradiente de recompensa para o estilo, embora o KL ainda atue. A comparação de teste tampouco mostrou ganho de voz infantil. Isso caracteriza uma limitação do sinal disponível nesta configuração, não uma incapacidade geral do modelo de aprender o estilo.
+
+\paragraph{Fala infantil após aprendizado supervisionado.} O sinal ainda é baixo nas primeiras centenas de atualizações após o aprendizado supervisionado, mas cresce com a continuação. No fim do treino sem penalidade de qualidade, porém, recua: entre as janelas 1.153--1.216 e 1.473--1.536, a nota cai de 0,55 para 0,42, a entropia sobe de 0,73 para 3,36 e as respostas se alongam. No teste, a nota de estilo chega a 0,69 e supera a do original em 47 dos 50 pares, mas a relevância cai de 0,98 para 0,70. Assim, o ganho de estilo na maioria dos pares coexistiu com perda nesse indicador de tarefa. O limite do juiz corta 24 das 50 respostas treinadas, restringindo a avaliação desses casos. Sem avaliar o aprendizado supervisionado isoladamente, não podemos separar seu efeito imediato do aprendizado posterior por GRPO.
+
+\paragraph{Fala infantil com qualidade.} O treino com penalidade de qualidade segue do passo 512 até o 2.560, com crescimento mais gradual do estilo. No teste, sua nota passa de 0,005 para 0,584 e a qualidade de 0,889 para 0,792. Em 17 dos 50 pares, a recompensa combinada aumenta enquanto a nota de qualidade cai. Isso mostra que a função admite compensar perdas de qualidade por ganhos de estilo, mesmo com a penalidade explícita. Os treinos com e sem penalidade diferem em duração, rubrica e limites de resposta, portanto não permitem medir isoladamente o efeito da penalidade.
+
+\paragraph{Entropia e estabilidade.} Na simplicidade e na fala infantil sem penalidade de qualidade, a elevação tardia da entropia acompanha queda das notas e alongamento das respostas. DAPO discute a leitura conjunta dessas medidas: aumentos de entropia podem acompanhar maior exploração, mas também geração repetitiva ou incoerente \cite{yu2025dapo}. O EntroPIC apresenta resultados de estabilização do treino pelo controle da entropia \cite{yang2026entropic}. Nos nossos experimentos, a combinação dos sinais reforça a interpretação de deterioração tardia, sem determinar sua causa.
+
+Os resultados distinguem obter sinal de recompensa, aumentar a nota de estilo e preservar o cumprimento da tarefa. Na fala infantil direta, os empates quase eliminam o gradiente de recompensa; no percurso após aprendizado supervisionado, o ganho de estilo no teste coexiste com menor relevância. A concisão apresenta melhora na maioria dos pares sem queda de relevância; os registros científicos são examinados também na avaliação comum a seguir. Assim, os limites variam entre objetivos e etapas do treino. Esses contrastes justificam avaliar estilo e tarefa separadamente; não demonstram superioridade de uma fonte de recompensa, pois modelos e protocolos diferem entre os experimentos.
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth]{exp2_training.pdf}
+\paperfigurecaption{Treino do Experimento 2: médias móveis de 32 atualizações, em perguntas variáveis. (a,c) Estilo infantil e entropia; o treino com penalidade de qualidade vai do passo 512 até o 2.560. (b,d) Estilo científico e entropia até 1.024; $Q$ indica qualidade na simplicidade. A elevação tardia de entropia acompanha a queda das notas nos treinos infantil sem qualidade e de simplicidade.}
+\label{fig:exp2}
+\end{minipage}
+\end{center}
+
+%===================================================================
+\subsection{Comparação entre os experimentos}
+\label{sec:cross-experiment}
+
+A Tabela~\ref{tab:cross-experiment} reúne respostas às mesmas 100 perguntas do SciQ, avaliadas pelos dois protocolos. Reutilizamos as respostas do Qwen fornecidas no CSV e geramos respostas dos três modelos LFM com decodificação gulosa, raciocínio habilitado e sem solicitar o estilo no prompt. Recalculamos as métricas automáticas para todos os modelos. O Haiku avaliou quatro respostas anônimas por pergunta e objetivo: os originais e as versões treinadas correspondentes dos dois experimentos. As passagens de referência foram usadas apenas na similaridade automática.
+
+\begin{table}[htbp]
+\centering
+\caption{Avaliação comum: médias em 100 perguntas por linha. FRE: legibilidade de Flesch; E: métrica automática de erudição; F: similaridade semântica com a referência; S e Q: estilo e cumprimento da tarefa pelo Haiku (0 a 1).}
+\label{tab:cross-experiment}
+\begin{tabular}{lllrrrrr}
+\toprule
+Objetivo & Exp. & Modelo & FRE & E & F & S & Q \\
+\midrule
+Simplicidade & 1 & Qwen original & 47,50 & -0,041 & 0,643 & 0,579 & 0,314 \\
+Simplicidade & 1 & Qwen simples & 78,48 & -0,273 & 0,489 & 0,158 & 0,029 \\
+Simplicidade & 2 & LFM original & 22,00 & -0,013 & 0,688 & 0,606 & 0,882 \\
+Simplicidade & 2 & LFM simples & 50,61 & -0,036 & 0,690 & 0,897 & 0,856 \\
+\midrule
+Erudição & 1 & Qwen original & 47,50 & -0,041 & 0,643 & 0,414 & 0,287 \\
+Erudição & 1 & Qwen erudito & 31,03 & 0,071 & 0,569 & 0,171 & 0,050 \\
+Erudição & 2 & LFM original & 22,00 & -0,013 & 0,688 & 0,761 & 0,883 \\
+Erudição & 2 & LFM erudito & 14,92 & -0,017 & 0,683 & 0,896 & 0,890 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+No Experimento~1, o FRE aumenta na simplicidade e a métrica de erudição aumenta no registro erudito, mas o Haiku atribui menor estilo em 97 e 88 dos 100 pares, respectivamente. Qualidade e similaridade com a referência também caem. O Qwen treinado melhora, portanto, os indicadores automáticos associados ao estilo-alvo, mas perde similaridade com a referência e recebe notas menores de estilo e qualidade pelo Haiku. Esses resultados não sustentam afirmar, sem qualificação, que as respostas ficaram mais simples ou mais eruditas: a melhora dos indicadores não se traduziu em melhor realização do estilo segundo a rubrica do juiz. A divergência é compatível com adaptação às métricas usadas na recompensa, sem determinar seu mecanismo.
+
+No Experimento~2, a simplicidade melhora tanto no FRE quanto no Haiku, com ganho de estilo em 92 dos 100 pares. A similaridade com a referência permanece próxima da original, enquanto a qualidade média cai de 0,882 para 0,856. Na erudição, o estilo melhora em 71 dos 100 pares, com qualidade média próxima da original; o FRE diminui, mas a métrica automática de erudição praticamente não muda. A concordância é, portanto, parcial: na simplicidade, FRE e Haiku indicam melhora; na erudição, o ganho pelo Haiku acompanha menor legibilidade, mas não maior pontuação automática de erudição. O ganho medido por um protocolo não implica melhora em todos os indicadores do outro. A comparação envolve modelos e condições diferentes, e o Haiku com suas rubricas também foi usado no treino do Experimento~2; não se trata de validação por um avaliador independente.
+
+\section{Conclusão}
+
+Nas configurações avaliadas, o GRPO alterou as métricas de estilo, com resultados distintos entre objetivos. No Experimento~1, a mudança de legibilidade veio acompanhada de repetição e menor fidelidade à referência. No Experimento~2, houve melhora de concisão na maioria dos pares de teste e aumento da nota de fala infantil após aprendizado supervisionado seguido de GRPO. A avaliação comum mostrou divergência no Experimento~1: ganhos nos indicadores automáticos de estilo coexistiram com piora de estilo e qualidade pelo Haiku. No Experimento~2, houve concordância entre FRE e Haiku na simplicidade, mas o ganho de erudição pelo juiz não se refletiu na métrica automática de erudição. Assim, os protocolos não são intercambiáveis. Na fala infantil com qualidade, a recompensa combinada aumentou mesmo em parte dos pares cuja nota de qualidade caiu. Assim, os resultados sustentam avaliar separadamente estilo e cumprimento da tarefa e acompanhar a evolução do treino. A alta de entropia acompanhou a deterioração tardia, sem esclarecer sua causa.
+
+\paragraph{Limitações.} Não houve avaliação humana nem validação sistemática por outro juiz; as notas e os indicadores de tarefa refletem as rubricas do avaliador usado no treino. Cada configuração usa uma única semente. Falta avaliação do aprendizado supervisionado isolado. Modelos, dados e protocolos diferem entre experimentos, limitando a comparação entre fontes de recompensa. Múltiplas sementes, avaliadores independentes e controles de treinamento são necessários para testar a generalidade dos ganhos e investigar as quedas tardias.
+
+% References start on a separate page so the main-content budget is unambiguous.
+\clearpage
+\phantomsection
+\label{sec:references}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\end{document}

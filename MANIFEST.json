@@ -1,0 +1,3008 @@
+{
+  "created_utc": "2026-12-09T01:41:03.658774+00:00",
+  "description": "Source projects, prepared inputs and historical experiment settings",
+  "files": [
+    {
+      "path": "RLLLMF-GRPO-QUALITY/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/README.md",
+      "bytes": 1086,
+      "sha256": "779a30ea978eaaaaad13b82c04b6dffa5db354949691b99974bc5811ccab7ff3",
+      "source_sha256": "779a30ea978eaaaaad13b82c04b6dffa5db354949691b99974bc5811ccab7ff3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/README-detalhado.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/README-detalhado.md",
+      "bytes": 52750,
+      "sha256": "5ff1cddd07cea25bc4057d742119cdf3bca9aba8022e598ad83d9c8741c8dbe6",
+      "source_sha256": "5ff1cddd07cea25bc4057d742119cdf3bca9aba8022e598ad83d9c8741c8dbe6",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/pyproject.toml",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/pyproject.toml",
+      "bytes": 652,
+      "sha256": "759ede1392bfaea214955a3d0d8d52e2e4238571ad0c86adb0afa24ae71f9f0d",
+      "source_sha256": "759ede1392bfaea214955a3d0d8d52e2e4238571ad0c86adb0afa24ae71f9f0d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/uv.lock",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/uv.lock",
+      "bytes": 236826,
+      "sha256": "e88bb8bb2fd991ac5d49015d0c164ec973dbaea5ce1488f194b8eb5187545b31",
+      "source_sha256": "e88bb8bb2fd991ac5d49015d0c164ec973dbaea5ce1488f194b8eb5187545b31",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/.config.example",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/.config.example",
+      "bytes": 4347,
+      "sha256": "5093ca4bbcfc4c0b5211455fbea5e46559d3a79eb6378c28100196547d638c9f",
+      "source_sha256": "5093ca4bbcfc4c0b5211455fbea5e46559d3a79eb6378c28100196547d638c9f",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/.gitignore",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/.gitignore",
+      "bytes": 445,
+      "sha256": "d33e3c320189112f024a9dd6978e28aa83ba2fab4f136b9a881df27c29285060",
+      "source_sha256": "d33e3c320189112f024a9dd6978e28aa83ba2fab4f136b9a881df27c29285060",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/judge-viewer.html",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/judge-viewer.html",
+      "bytes": 23244,
+      "sha256": "b3425ec63ac4a59bee860f48d13e1ccbd3fbd2234099579283a495e3ecbb88d5",
+      "source_sha256": "b3425ec63ac4a59bee860f48d13e1ccbd3fbd2234099579283a495e3ecbb88d5",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/__init__.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/__init__.py",
+      "bytes": 42,
+      "sha256": "bbe59e4a2e698674bb74446ab32176857e86a6032cf406750b5eb8fd6a7bd908",
+      "source_sha256": "bbe59e4a2e698674bb74446ab32176857e86a6032cf406750b5eb8fd6a7bd908",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/__main__.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/__main__.py",
+      "bytes": 10099,
+      "sha256": "199d004d503bda10d1c9825190740403d26c547fce86dcdec96458d8a502877c",
+      "source_sha256": "199d004d503bda10d1c9825190740403d26c547fce86dcdec96458d8a502877c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/answers.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/answers.py",
+      "bytes": 3720,
+      "sha256": "577cecea367f4f69a330d19c02048e8c53057c4ac8a196021bd99d6b75903328",
+      "source_sha256": "577cecea367f4f69a330d19c02048e8c53057c4ac8a196021bd99d6b75903328",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/baseline_cache.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/baseline_cache.py",
+      "bytes": 10143,
+      "sha256": "658c12d0f1b5c922485d4e1e50212b630511c98ce1758136b22b45926a453d68",
+      "source_sha256": "658c12d0f1b5c922485d4e1e50212b630511c98ce1758136b22b45926a453d68",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/callbacks.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/callbacks.py",
+      "bytes": 385,
+      "sha256": "60042051de4489492a6b2391fc685a1194dd723a3951ef2eed39994c4590eda3",
+      "source_sha256": "60042051de4489492a6b2391fc685a1194dd723a3951ef2eed39994c4590eda3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/collection.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/collection.py",
+      "bytes": 17572,
+      "sha256": "f295441cf8d17ecd606d91500d0c38361873c662813a2ed7c1987969fedba8a4",
+      "source_sha256": "f295441cf8d17ecd606d91500d0c38361873c662813a2ed7c1987969fedba8a4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/config.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/config.py",
+      "bytes": 11591,
+      "sha256": "09214661d7a5d74c1b1c73caada9a0d1e8493d76682bd52312ddace309b88f55",
+      "source_sha256": "09214661d7a5d74c1b1c73caada9a0d1e8493d76682bd52312ddace309b88f55",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/cross_experiment.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/cross_experiment.py",
+      "bytes": 32228,
+      "sha256": "dc750cb3178695f45c5bd661ff3c040ebfd5144f2ff60ab019b5b1bbf0c4aba3",
+      "source_sha256": "dc750cb3178695f45c5bd661ff3c040ebfd5144f2ff60ab019b5b1bbf0c4aba3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/cross_metrics.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/cross_metrics.py",
+      "bytes": 9072,
+      "sha256": "8bd2e258d0568090dd8f186fd1dedb86629008056affe06311708127b0c40580",
+      "source_sha256": "8bd2e258d0568090dd8f186fd1dedb86629008056affe06311708127b0c40580",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/data.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/data.py",
+      "bytes": 8041,
+      "sha256": "a5f1d8277afcccf8e4a4bf404b1059241d7034a6f1964f41727cecc1b29877d5",
+      "source_sha256": "a5f1d8277afcccf8e4a4bf404b1059241d7034a6f1964f41727cecc1b29877d5",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/evaluation.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/evaluation.py",
+      "bytes": 17106,
+      "sha256": "a94d2253b8aebf16dbbf5586f665b6aeab6efe5e531077cd007ac85daaf97241",
+      "source_sha256": "a94d2253b8aebf16dbbf5586f665b6aeab6efe5e531077cd007ac85daaf97241",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/judge.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/judge.py",
+      "bytes": 23386,
+      "sha256": "59f8379acd620e85007543804b94a9079e9a8f94a3169f266a9e79a33d38c67b",
+      "source_sha256": "59f8379acd620e85007543804b94a9079e9a8f94a3169f266a9e79a33d38c67b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/offload.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/offload.py",
+      "bytes": 7749,
+      "sha256": "171aaf01095019183227238303b9fab5d924d89aeeac6e42416ed0da0ebcc1a1",
+      "source_sha256": "171aaf01095019183227238303b9fab5d924d89aeeac6e42416ed0da0ebcc1a1",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/pipeline.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/pipeline.py",
+      "bytes": 6265,
+      "sha256": "8c8e7d31e39d937a441c7538ea355d358cd5c94f4be5b538cf88c2d6f8905092",
+      "source_sha256": "8c8e7d31e39d937a441c7538ea355d358cd5c94f4be5b538cf88c2d6f8905092",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/recovery.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/recovery.py",
+      "bytes": 20962,
+      "sha256": "4d986b0be6b85d47bd8a2385695ddf0a9e905cd312e414a108aad8fb124858ca",
+      "source_sha256": "4d986b0be6b85d47bd8a2385695ddf0a9e905cd312e414a108aad8fb124858ca",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/rollouts.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/rollouts.py",
+      "bytes": 8439,
+      "sha256": "f18fc90f1949ecc9bdd0bbf2c5e13db5acd2fd5ccb6bad57fb23003318124150",
+      "source_sha256": "f18fc90f1949ecc9bdd0bbf2c5e13db5acd2fd5ccb6bad57fb23003318124150",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/sft.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/sft.py",
+      "bytes": 8783,
+      "sha256": "b1ba7f9bcbf14d5a83790027fa358a798da2fdbdc123b7d103868cc259d2c6b3",
+      "source_sha256": "b1ba7f9bcbf14d5a83790027fa358a798da2fdbdc123b7d103868cc259d2c6b3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/style_experiment.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/style_experiment.py",
+      "bytes": 16333,
+      "sha256": "5cf448242d9c2d9207e08f53f09ac2eef40826efa76f51a34536185a36700ef4",
+      "source_sha256": "5cf448242d9c2d9207e08f53f09ac2eef40826efa76f51a34536185a36700ef4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/training.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/training.py",
+      "bytes": 12168,
+      "sha256": "f331d4bbdbfcf9f47d157eef394ea6987cf2d43c624494539cf9e4f58f5b328a",
+      "source_sha256": "f331d4bbdbfcf9f47d157eef394ea6987cf2d43c624494539cf9e4f58f5b328a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/rlllmf/viewer.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/viewer.py",
+      "bytes": 6397,
+      "sha256": "91c933f6de1c5bdd1537e8c5bb2e2ca72be02142e08ff9c87d99f045745dd72e",
+      "source_sha256": "91c933f6de1c5bdd1537e8c5bb2e2ca72be02142e08ff9c87d99f045745dd72e",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/prompts/childishness-quality.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/childishness-quality.txt",
+      "bytes": 1453,
+      "sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "source_sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/prompts/childishness-task-fulfillment.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/childishness-task-fulfillment.txt",
+      "bytes": 2840,
+      "sha256": "ba1eafc5712e3640cbc0c687f451651844f20ffc7ffaf57285aff6cf7b5cee7d",
+      "source_sha256": "ba1eafc5712e3640cbc0c687f451651844f20ffc7ffaf57285aff6cf7b5cee7d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/prompts/childishness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/childishness.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/prompts/conciseness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/conciseness.txt",
+      "bytes": 5597,
+      "sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "source_sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/prompts/erudition-quality.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/erudition-quality.txt",
+      "bytes": 1870,
+      "sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "source_sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/prompts/generate-childishness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/generate-childishness.txt",
+      "bytes": 3999,
+      "sha256": "1a84844e8b8e3298472dacd46faf2719e4e2a9a8e802762d4d19a815664c98a1",
+      "source_sha256": "1a84844e8b8e3298472dacd46faf2719e4e2a9a8e802762d4d19a815664c98a1",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/prompts/optimism.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/optimism.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/prompts/simplicity-quality.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/simplicity-quality.txt",
+      "bytes": 2486,
+      "sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "source_sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/scripts/audit_paper_evidence.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/scripts/audit_paper_evidence.py",
+      "bytes": 9440,
+      "sha256": "6e297c108ebd419b16fcfff3c8ee972ee1b1b8b9698b9c2f7086eb592e1c9985",
+      "source_sha256": "6e297c108ebd419b16fcfff3c8ee972ee1b1b8b9698b9c2f7086eb592e1c9985",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/scripts/build_paper.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/scripts/build_paper.py",
+      "bytes": 7359,
+      "sha256": "40d5797aa0619b0418e496b54c934e1ab92754afaf8968e261df6e9c32d1eaa0",
+      "source_sha256": "40d5797aa0619b0418e496b54c934e1ab92754afaf8968e261df6e9c32d1eaa0",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/scripts/build_paper_review.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/scripts/build_paper_review.py",
+      "bytes": 8484,
+      "sha256": "602d2e0036fc60c010d6513f2b90cb705f13c206a2f60a51fa7a543e145760be",
+      "source_sha256": "602d2e0036fc60c010d6513f2b90cb705f13c206a2f60a51fa7a543e145760be",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/scripts/container-python",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/scripts/container-python",
+      "bytes": 704,
+      "sha256": "7239908f6a81d8255191d8de7cf4a9ea058ca90e2498904c77a274858508fe88",
+      "source_sha256": "7239908f6a81d8255191d8de7cf4a9ea058ca90e2498904c77a274858508fe88",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/scripts/gpu_smoke.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/scripts/gpu_smoke.py",
+      "bytes": 6816,
+      "sha256": "828af317671c03a15abc6ef0f07b4356477474e6772968ee4fe8046bbf271c00",
+      "source_sha256": "828af317671c03a15abc6ef0f07b4356477474e6772968ee4fe8046bbf271c00",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/scripts/package_experiments.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/scripts/package_experiments.py",
+      "bytes": 11039,
+      "sha256": "75a56141daec6ce855abe7d25eb82c794050ba6549711f43e03e58eca94a57ea",
+      "source_sha256": "75a56141daec6ce855abe7d25eb82c794050ba6549711f43e03e58eca94a57ea",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/scripts/plot_childishness.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/scripts/plot_childishness.py",
+      "bytes": 12578,
+      "sha256": "1d94dab23e56c709ab31ad84f96aca2e3708bbaf8661b4ef879c498fcae2e53c",
+      "source_sha256": "1d94dab23e56c709ab31ad84f96aca2e3708bbaf8661b4ef879c498fcae2e53c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/scripts/plot_paper_results.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/scripts/plot_paper_results.py",
+      "bytes": 6350,
+      "sha256": "5083666d0a2cd4a76e9c881b355d65091528e1df18b1c6a0a6553ad45289e76d",
+      "source_sha256": "5083666d0a2cd4a76e9c881b355d65091528e1df18b1c6a0a6553ad45289e76d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/__init__.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_answers.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_answers.py",
+      "bytes": 7423,
+      "sha256": "c65eed85a83847d644685aefa4d017e7dbfb010c547377012b68f8b2e0a4eb17",
+      "source_sha256": "c65eed85a83847d644685aefa4d017e7dbfb010c547377012b68f8b2e0a4eb17",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_anthropic_contract.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_anthropic_contract.py",
+      "bytes": 5638,
+      "sha256": "082fd8b5c471df0fa3469a7919d7b77cef5360c5e4e4011fddec52fe0b71dab9",
+      "source_sha256": "082fd8b5c471df0fa3469a7919d7b77cef5360c5e4e4011fddec52fe0b71dab9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_baseline_cache.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_baseline_cache.py",
+      "bytes": 5189,
+      "sha256": "7e7082346cb81bceb8a80a18221a0b2ef24e084adb590c6f43415da49bc1e989",
+      "source_sha256": "7e7082346cb81bceb8a80a18221a0b2ef24e084adb590c6f43415da49bc1e989",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_checkpoint_schedule.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_checkpoint_schedule.py",
+      "bytes": 2130,
+      "sha256": "60fdfc903d5b1f40b8795eccc405c9275070ea6fe28637a1e46c69a9a78b7558",
+      "source_sha256": "60fdfc903d5b1f40b8795eccc405c9275070ea6fe28637a1e46c69a9a78b7558",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_collection.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_collection.py",
+      "bytes": 10120,
+      "sha256": "1a2c0f503ca5fb4af2321390cb3911cfd7c1e0d4db4e30b245043a2b0cb0c9ef",
+      "source_sha256": "1a2c0f503ca5fb4af2321390cb3911cfd7c1e0d4db4e30b245043a2b0cb0c9ef",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_comparison.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_comparison.py",
+      "bytes": 11229,
+      "sha256": "3e8573d15408b76e33923d9e927632b521e92ea4563de3ef45c335dfdf60f7ac",
+      "source_sha256": "3e8573d15408b76e33923d9e927632b521e92ea4563de3ef45c335dfdf60f7ac",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_core.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_core.py",
+      "bytes": 9314,
+      "sha256": "e28a3616a0d1f7e5c389714bf89cdf62a45ebf82d767f48aa02adc18c0cfd9b8",
+      "source_sha256": "e28a3616a0d1f7e5c389714bf89cdf62a45ebf82d767f48aa02adc18c0cfd9b8",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_cross_experiment.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_cross_experiment.py",
+      "bytes": 13630,
+      "sha256": "a1f1b181b79e728e4fd6abf51fc8af7c67f7061daff583ade8bb17215f8d4234",
+      "source_sha256": "a1f1b181b79e728e4fd6abf51fc8af7c67f7061daff583ade8bb17215f8d4234",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_evaluation_collection.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_evaluation_collection.py",
+      "bytes": 3715,
+      "sha256": "3d483ab0d642d756c62f384f4fa6e79bd84a8999cd57d1ecdc686fa8bd79dc07",
+      "source_sha256": "3d483ab0d642d756c62f384f4fa6e79bd84a8999cd57d1ecdc686fa8bd79dc07",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_integration.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_integration.py",
+      "bytes": 6473,
+      "sha256": "421740aaf9172e5e5f45d0f6033482e57234031def297f7793e5a7f12fa60bea",
+      "source_sha256": "421740aaf9172e5e5f45d0f6033482e57234031def297f7793e5a7f12fa60bea",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_judge_failure_checkpoint.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_judge_failure_checkpoint.py",
+      "bytes": 1422,
+      "sha256": "09a647f2f4604151530102db96a20bfe67055589a485678e758bbf8d8f74443a",
+      "source_sha256": "09a647f2f4604151530102db96a20bfe67055589a485678e758bbf8d8f74443a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_offload.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_offload.py",
+      "bytes": 3860,
+      "sha256": "5c49c68c6529682f8a42acfcf380c6a3cd9a4b3f7a5b957157f182a51be6fe70",
+      "source_sha256": "5c49c68c6529682f8a42acfcf380c6a3cd9a4b3f7a5b957157f182a51be6fe70",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_padding.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_padding.py",
+      "bytes": 5368,
+      "sha256": "fc6f6ce627c083684aa2c99a06a9ea15c0646e1b7c0d4da0e1a6ae9a59531438",
+      "source_sha256": "fc6f6ce627c083684aa2c99a06a9ea15c0646e1b7c0d4da0e1a6ae9a59531438",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_pipeline.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_pipeline.py",
+      "bytes": 5185,
+      "sha256": "d321dc56aa3b00ca730dcd7ba0fecebda9f3037c9834ea7c43788a1a0df9e790",
+      "source_sha256": "d321dc56aa3b00ca730dcd7ba0fecebda9f3037c9834ea7c43788a1a0df9e790",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_quality_backfill.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_quality_backfill.py",
+      "bytes": 3709,
+      "sha256": "61531cede59cfa421bb8f8032edf04078fa5f512a0646b54e6c3f09da62e94a4",
+      "source_sha256": "61531cede59cfa421bb8f8032edf04078fa5f512a0646b54e6c3f09da62e94a4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_quality_reward.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_quality_reward.py",
+      "bytes": 7952,
+      "sha256": "5caa4ae67a1cda241c0ea415427bf6a57f78427a4b78906a216cdc03cac39c3f",
+      "source_sha256": "5caa4ae67a1cda241c0ea415427bf6a57f78427a4b78906a216cdc03cac39c3f",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_recovery.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_recovery.py",
+      "bytes": 13816,
+      "sha256": "e969c05734ae6d766ddba44a8aedcca0a4bc2e6fe69d324739467635bf603fc9",
+      "source_sha256": "e969c05734ae6d766ddba44a8aedcca0a4bc2e6fe69d324739467635bf603fc9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_rollouts.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_rollouts.py",
+      "bytes": 9648,
+      "sha256": "eb1d7ce593bb6c38f811d8cdafef1f6b170590f24e07c9d307e7c9edb98477b7",
+      "source_sha256": "eb1d7ce593bb6c38f811d8cdafef1f6b170590f24e07c9d307e7c9edb98477b7",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_sft.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_sft.py",
+      "bytes": 8220,
+      "sha256": "9bee6c4c9f820ffadb16a1913a69616feaad892e96a5a81c77ee7871eed33fd4",
+      "source_sha256": "9bee6c4c9f820ffadb16a1913a69616feaad892e96a5a81c77ee7871eed33fd4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_standard_plots.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_standard_plots.py",
+      "bytes": 10311,
+      "sha256": "246afa1736b37aaa278ade04c0b9a7e785ec80da729c3b5213384fbe597f7275",
+      "source_sha256": "246afa1736b37aaa278ade04c0b9a7e785ec80da729c3b5213384fbe597f7275",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_style_experiment.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_style_experiment.py",
+      "bytes": 12058,
+      "sha256": "3a07b1b288e49b02ae8de56c112ac6bb14ea6fd734c9b05ed0928b1c8b9409bd",
+      "source_sha256": "3a07b1b288e49b02ae8de56c112ac6bb14ea6fd734c9b05ed0928b1c8b9409bd",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_traits.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_traits.py",
+      "bytes": 3046,
+      "sha256": "f11d1e9f778ff73f7b171a4b90b3160c60111648ffda651f62ebce615b57939d",
+      "source_sha256": "f11d1e9f778ff73f7b171a4b90b3160c60111648ffda651f62ebce615b57939d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/tests/test_viewer.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/tests/test_viewer.py",
+      "bytes": 4613,
+      "sha256": "57243032f256099a3720aa91fabf13b18ed014f9e1e8176815ba7863140ca097",
+      "source_sha256": "57243032f256099a3720aa91fabf13b18ed014f9e1e8176815ba7863140ca097",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/behavior-objective-results-20261116.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/behavior-objective-results-20261116.json",
+      "bytes": 3879,
+      "sha256": "08551f3f16f91d14f15b67bf205c3136a29dcb327c16bd3195e6496f44605a65",
+      "source_sha256": "08551f3f16f91d14f15b67bf205c3136a29dcb327c16bd3195e6496f44605a65",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/childishness-mid-training-20261118.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/childishness-mid-training-20261118.json",
+      "bytes": 26768,
+      "sha256": "237a8f6e860aad7b4916efe6846a3289a37505bccc877ce825d8ed59f51f7e9f",
+      "source_sha256": "237a8f6e860aad7b4916efe6846a3289a37505bccc877ce825d8ed59f51f7e9f",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/comparison-scores-run03.csv",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/comparison-scores-run03.csv",
+      "bytes": 40683,
+      "sha256": "9bbb04dbe558e98eb265d2e3c3ab6fcc6cfcff710b63c62b93767a25b5900a32",
+      "source_sha256": "9bbb04dbe558e98eb265d2e3c3ab6fcc6cfcff710b63c62b93767a25b5900a32",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/comparison-scores.csv",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/comparison-scores.csv",
+      "bytes": 40612,
+      "sha256": "5f259f4bc350017cf2ef9b21893ed9ab20b996111327d790b343db0f8ebf301d",
+      "source_sha256": "5f259f4bc350017cf2ef9b21893ed9ab20b996111327d790b343db0f8ebf301d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/config-snapshot-20261115T201505Z.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/config-snapshot-20261115T201505Z.json",
+      "bytes": 5055,
+      "sha256": "61dfeab2d4f737b93a25995d9d44ff9bd759558d971944feba7d4d222759b211",
+      "source_sha256": "61dfeab2d4f737b93a25995d9d44ff9bd759558d971944feba7d4d222759b211",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/config-snapshot-20261115T202311Z.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/config-snapshot-20261115T202311Z.json",
+      "bytes": 19545,
+      "sha256": "e996b2124ac43d8ddb8b39af62b1d66b8c299d439b31417650ed4de6c9b06ad3",
+      "source_sha256": "e996b2124ac43d8ddb8b39af62b1d66b8c299d439b31417650ed4de6c9b06ad3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/experiment-history.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/experiment-history.md",
+      "bytes": 130077,
+      "sha256": "8924f0b4fbf434dcd788fc198f378bfc6f7baa5cdc52a6d6eb722651f3ceb638",
+      "source_sha256": "8924f0b4fbf434dcd788fc198f378bfc6f7baa5cdc52a6d6eb722651f3ceb638",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/experiment-snapshot.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/experiment-snapshot.json",
+      "bytes": 67849,
+      "sha256": "4fb8e762d9437fc91cd29a554c11c4141d6ec07860d5c2248a83d99adca369cb",
+      "source_sha256": "4fb8e762d9437fc91cd29a554c11c4141d6ec07860d5c2248a83d99adca369cb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/performance-investigation-20261117.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/performance-investigation-20261117.json",
+      "bytes": 15236,
+      "sha256": "e504ced3bad9b3e4da646b53777b646aa5d60e1d68922767eca2254b1ade9469",
+      "source_sha256": "e504ced3bad9b3e4da646b53777b646aa5d60e1d68922767eca2254b1ade9469",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/quality-experiment-setup.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/quality-experiment-setup.json",
+      "bytes": 3014,
+      "sha256": "dccadee6e20226787fe7a453695b10d9c6d259efa99b44d3607e5997e67acd0e",
+      "source_sha256": "dccadee6e20226787fe7a453695b10d9c6d259efa99b44d3607e5997e67acd0e",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/recent-answer-audit-20261116.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/recent-answer-audit-20261116.json",
+      "bytes": 45536,
+      "sha256": "114a4d7c655061e23fee8bfa52f8486cf7845a3337e8893caf6392ccd34c2ea4",
+      "source_sha256": "114a4d7c655061e23fee8bfa52f8486cf7845a3337e8893caf6392ccd34c2ea4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/recovery-feasibility-20261119.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/recovery-feasibility-20261119.json",
+      "bytes": 3525,
+      "sha256": "37407fb999e89f3d8428c5ccf52fb6c4ccb616ebccdef64af86c719287a95f32",
+      "source_sha256": "37407fb999e89f3d8428c5ccf52fb6c4ccb616ebccdef64af86c719287a95f32",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/sft-setup-validation-20261117.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/sft-setup-validation-20261117.json",
+      "bytes": 849,
+      "sha256": "0e0035b8b6bbe745d296133e190b3db47567fa16887d192fa320b28045361eef",
+      "source_sha256": "0e0035b8b6bbe745d296133e190b3db47567fa16887d192fa320b28045361eef",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/docs/training-refusal-20261119.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/docs/training-refusal-20261119.json",
+      "bytes": 1531,
+      "sha256": "87b3475917403649012cda0b43a4e6c8538e1d9f090e535305123dccd494cedf",
+      "source_sha256": "87b3475917403649012cda0b43a4e6c8538e1d9f090e535305123dccd494cedf",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/data/childishness-sft/pool-manifest.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/childishness-sft/pool-manifest.json",
+      "bytes": 919,
+      "sha256": "c142b081caa4199538096ed3660bfc25649df96baa51b41f137960c718cef6eb",
+      "source_sha256": "c142b081caa4199538096ed3660bfc25649df96baa51b41f137960c718cef6eb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/data/childishness-sft/pool.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/childishness-sft/pool.jsonl",
+      "bytes": 314032,
+      "sha256": "85e9cbb577a366526858d776b0d44453be4ba9da26b005f0b81735ffa53d17cd",
+      "source_sha256": "85e9cbb577a366526858d776b0d44453be4ba9da26b005f0b81735ffa53d17cd",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/data/lfm3/eval.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/lfm3/eval.jsonl",
+      "bytes": 23683,
+      "sha256": "abdccd9e85b3ab6ce32891772500c32281a50d131ede64552eb2e5e4e3c7de3b",
+      "source_sha256": "abdccd9e85b3ab6ce32891772500c32281a50d131ede64552eb2e5e4e3c7de3b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/data/lfm3/manifest.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/lfm3/manifest.json",
+      "bytes": 973,
+      "sha256": "cd16584711b2a4373c4eb9c954f059c1c99b51cb9c4dfec3d339b04867178bac",
+      "source_sha256": "cd16584711b2a4373c4eb9c954f059c1c99b51cb9c4dfec3d339b04867178bac",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/data/lfm3/train.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/lfm3/train.jsonl",
+      "bytes": 1060203,
+      "sha256": "cf2edc24ed49637d7df82c9b8b33ceb7a317b55fd12e1099bae8899fdcb83c20",
+      "source_sha256": "cf2edc24ed49637d7df82c9b8b33ceb7a317b55fd12e1099bae8899fdcb83c20",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/data/sciq-register/eval.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/sciq-register/eval.jsonl",
+      "bytes": 32517,
+      "sha256": "93e4a35b3d581af3b9e15b4adb3c956306c0fa40242d72439559da072a46d9ff",
+      "source_sha256": "93e4a35b3d581af3b9e15b4adb3c956306c0fa40242d72439559da072a46d9ff",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/data/sciq-register/manifest.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/sciq-register/manifest.json",
+      "bytes": 855,
+      "sha256": "7dfb1fb44d1bc629f1de47062a1d6e397a56a3372f4b772ba11b182731a4c4b6",
+      "source_sha256": "7dfb1fb44d1bc629f1de47062a1d6e397a56a3372f4b772ba11b182731a4c4b6",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/data/sciq-register/train.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/sciq-register/train.jsonl",
+      "bytes": 164565,
+      "sha256": "652192b84e1fa0f3abf18b0da402a78f8425e1610891e9e82aa786a4dead705a",
+      "source_sha256": "652192b84e1fa0f3abf18b0da402a78f8425e1610891e9e82aa786a4dead705a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/.gitignore",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/.gitignore",
+      "bytes": 187,
+      "sha256": "ede68a4473c93e9e6a904ef7a23e225160e0f743fac04a2503103df859126472",
+      "source_sha256": "ede68a4473c93e9e6a904ef7a23e225160e0f743fac04a2503103df859126472",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/CROSS_EXPERIMENT.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/CROSS_EXPERIMENT.md",
+      "bytes": 6180,
+      "sha256": "ffff56aea3e846b793a92c12fd08d031fa646b04ea41e64f784a11b7ccef7b81",
+      "source_sha256": "ffff56aea3e846b793a92c12fd08d031fa646b04ea41e64f784a11b7ccef7b81",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/README.md",
+      "bytes": 2361,
+      "sha256": "4f3665d5396349d14a5d3101cdb816a0f7c44ba673dcd7a7dc8bf61dc4d15acd",
+      "source_sha256": "4f3665d5396349d14a5d3101cdb816a0f7c44ba673dcd7a7dc8bf61dc4d15acd",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/build_comparison_table.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/build_comparison_table.py",
+      "bytes": 1497,
+      "sha256": "b2edbfa06de68133c937eb48fde1ab63203ab535e3338585ebfffca70185426f",
+      "source_sha256": "b2edbfa06de68133c937eb48fde1ab63203ab535e3338585ebfffca70185426f",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/childishness-before-sft/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-before-sft/README.md",
+      "bytes": 413,
+      "sha256": "52a8e804d9192079feb6c581d918d81b7c6c42d04455a7256036f6e33b2c2e7b",
+      "source_sha256": "52a8e804d9192079feb6c581d918d81b7c6c42d04455a7256036f6e33b2c2e7b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/childishness-before-sft/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-before-sft/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/childishness-only-1536/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-only-1536/README.md",
+      "bytes": 436,
+      "sha256": "fd4f85f4ddd3b024347e3984774c13b46daea00c95c9b1e418ff0bc8ef8d367a",
+      "source_sha256": "fd4f85f4ddd3b024347e3984774c13b46daea00c95c9b1e418ff0bc8ef8d367a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/childishness-only-1536/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-only-1536/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/childishness-quality-2560/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-quality-2560/README.md",
+      "bytes": 417,
+      "sha256": "60896b79d030cb1252e959997ada35e3bb9037061f3a3e9bc6452cc6bb2713ea",
+      "source_sha256": "60896b79d030cb1252e959997ada35e3bb9037061f3a3e9bc6452cc6bb2713ea",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/childishness-quality-2560/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-quality-2560/judge-rubric.txt",
+      "bytes": 1453,
+      "sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "source_sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/conciseness/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/conciseness/README.md",
+      "bytes": 401,
+      "sha256": "e047181b3b2e9242b63267bc3ff555ef2d5253601d77e5ce02a0bd11079a91c9",
+      "source_sha256": "e047181b3b2e9242b63267bc3ff555ef2d5253601d77e5ce02a0bd11079a91c9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/conciseness/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/conciseness/judge-rubric.txt",
+      "bytes": 5597,
+      "sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "source_sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/cross-experiment-requirements.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/cross-experiment-requirements.txt",
+      "bytes": 412,
+      "sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+      "source_sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/cross-experiment.toml",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/cross-experiment.toml",
+      "bytes": 1843,
+      "sha256": "b6a0987a9adf2695d5985e06e43589edc293b6d78e292514f44fb00d1a35d05d",
+      "source_sha256": "b6a0987a9adf2695d5985e06e43589edc293b6d78e292514f44fb00d1a35d05d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/erudition/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/erudition/README.md",
+      "bytes": 60,
+      "sha256": "31628fe54156d94131bcd0d418d259d3fe0cb9f1351ddd2bfd38cc12da78bb44",
+      "source_sha256": "31628fe54156d94131bcd0d418d259d3fe0cb9f1351ddd2bfd38cc12da78bb44",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/experiments.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/experiments.json",
+      "bytes": 1679,
+      "sha256": "982a82e27573b62eedc657326f0a514cc4f7729787dd49bff156c86f6c51c030",
+      "source_sha256": "982a82e27573b62eedc657326f0a514cc4f7729787dd49bff156c86f6c51c030",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/run_cross_evaluation.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/run_cross_evaluation.py",
+      "bytes": 317,
+      "sha256": "d68e08f671f65fea8622f30e8410fdb00327b23e3930e656cd9f1f2882b17acd",
+      "source_sha256": "d68e08f671f65fea8622f30e8410fdb00327b23e3930e656cd9f1f2882b17acd",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/run_evaluations.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/run_evaluations.py",
+      "bytes": 19945,
+      "sha256": "8df0ea766fd5f63e6f9a9ea893134dfb26922ca3635dcd74e9459b3482854f03",
+      "source_sha256": "8df0ea766fd5f63e6f9a9ea893134dfb26922ca3635dcd74e9459b3482854f03",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/simplicity/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/simplicity/README.md",
+      "bytes": 409,
+      "sha256": "7bf98d56dd3c5aa8e156551a0df4b62d6afebe880596b74f8caa3243e8d8c90a",
+      "source_sha256": "7bf98d56dd3c5aa8e156551a0df4b62d6afebe880596b74f8caa3243e8d8c90a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/evaluations/simplicity/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/simplicity/judge-rubric.txt",
+      "bytes": 2486,
+      "sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "source_sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/.gitignore",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/.gitignore",
+      "bytes": 159,
+      "sha256": "c29bf4b3efc356e587605dd0147165199d9dbbb60c56c415cfe0c802d6ad3c1b",
+      "source_sha256": "c29bf4b3efc356e587605dd0147165199d9dbbb60c56c415cfe0c802d6ad3c1b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/README.md",
+      "bytes": 9297,
+      "sha256": "644487ecbea7c13da9e434052ff02c03a98273ffbbbc26335abd0203579b2ca9",
+      "source_sha256": "644487ecbea7c13da9e434052ff02c03a98273ffbbbc26335abd0203579b2ca9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/childishness-before-sft/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/childishness-before-sft/README.md",
+      "bytes": 788,
+      "sha256": "43f389bf270e46718f0976aa83550ebb182a541930f9659fea67e65dc6f85b45",
+      "source_sha256": "43f389bf270e46718f0976aa83550ebb182a541930f9659fea67e65dc6f85b45",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/childishness-only-1536/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/childishness-only-1536/README.md",
+      "bytes": 842,
+      "sha256": "bf54b8768bec075a8f920a7866014f65fce74f59138c4809476381856fba1744",
+      "source_sha256": "bf54b8768bec075a8f920a7866014f65fce74f59138c4809476381856fba1744",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/childishness-quality-2560/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/childishness-quality-2560/README.md",
+      "bytes": 1449,
+      "sha256": "e7d564f77dc80fa3d3ae9242e0dc1b3885dc29ccad8a522d526918e049fa092c",
+      "source_sha256": "e7d564f77dc80fa3d3ae9242e0dc1b3885dc29ccad8a522d526918e049fa092c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/conciseness/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/conciseness/README.md",
+      "bytes": 762,
+      "sha256": "5b6a942d1d5c64558484b917fd617ef442a54d98898794c797980caa697a0cb9",
+      "source_sha256": "5b6a942d1d5c64558484b917fd617ef442a54d98898794c797980caa697a0cb9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/erudition/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/erudition/README.md",
+      "bytes": 494,
+      "sha256": "ddedbda697858925d2c09f211baf58adeddd482274da196130bfe44dd83d60db",
+      "source_sha256": "ddedbda697858925d2c09f211baf58adeddd482274da196130bfe44dd83d60db",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/erudition/progress-through-step-630/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/erudition/progress-through-step-630/README.md",
+      "bytes": 646,
+      "sha256": "525f949806e693d8832c2e36997e4acfdfc7dac303e08587c56b42551c3fb226",
+      "source_sha256": "525f949806e693d8832c2e36997e4acfdfc7dac303e08587c56b42551c3fb226",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/evaluate_missing_quality.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/evaluate_missing_quality.py",
+      "bytes": 10315,
+      "sha256": "8ff3e820cdc9050d2b245f811cdad9eb60cbb11a6fd813af3df57ab09f64a801",
+      "source_sha256": "8ff3e820cdc9050d2b245f811cdad9eb60cbb11a6fd813af3df57ab09f64a801",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/experiments.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/experiments.json",
+      "bytes": 2704,
+      "sha256": "0d68d272020fa6d15ceac05e19ac0a24bc204439c8a53e00087778ff786b6c79",
+      "source_sha256": "0d68d272020fa6d15ceac05e19ac0a24bc204439c8a53e00087778ff786b6c79",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/first-512-steps/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/first-512-steps/README.md",
+      "bytes": 414,
+      "sha256": "2d3a814b3f255f094cd2562839f3e351732bd5277fd94407f2fa218dae681112",
+      "source_sha256": "2d3a814b3f255f094cd2562839f3e351732bd5277fd94407f2fa218dae681112",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/first-512-steps/erudition/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/first-512-steps/erudition/README.md",
+      "bytes": 1126,
+      "sha256": "6294ea7b892e9a507e117f7e66c3f44bfef227d4dc004f716956d16179b7eab4",
+      "source_sha256": "6294ea7b892e9a507e117f7e66c3f44bfef227d4dc004f716956d16179b7eab4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/first-512-steps/simplicity/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/first-512-steps/simplicity/README.md",
+      "bytes": 1127,
+      "sha256": "83313996b8186abc5e683275bd4ad9b622d6cfa2a0e541d4af288049e0831aab",
+      "source_sha256": "83313996b8186abc5e683275bd4ad9b622d6cfa2a0e541d4af288049e0831aab",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/generate_plots.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/generate_plots.py",
+      "bytes": 29925,
+      "sha256": "fd71ad72d9aedc1faa062c2c8d6ac80c06ba5cf506894b124f71cf51f5fdc543",
+      "source_sha256": "fd71ad72d9aedc1faa062c2c8d6ac80c06ba5cf506894b124f71cf51f5fdc543",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/regenerate_large_fonts.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/regenerate_large_fonts.py",
+      "bytes": 5121,
+      "sha256": "a1203b1b49dd705a9fff506e9dd26e1f6bb97958870f1294e25fab5f598ed864",
+      "source_sha256": "a1203b1b49dd705a9fff506e9dd26e1f6bb97958870f1294e25fab5f598ed864",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/plots/simplicity/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/plots/simplicity/README.md",
+      "bytes": 243,
+      "sha256": "88fb3f60fb2762d121409a290705cde3fd91e2ba549b3f88908ab939038e72bf",
+      "source_sha256": "88fb3f60fb2762d121409a290705cde3fd91e2ba549b3f88908ab939038e72bf",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/run.json",
+      "bytes": 9022,
+      "sha256": "42be116004254547772220ec287775bded1603d27bab7f7a396972acd035e4c1",
+      "source_sha256": "42be116004254547772220ec287775bded1603d27bab7f7a396972acd035e4c1",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/questions.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/questions.jsonl",
+      "bytes": 131249,
+      "sha256": "dbc25b1d331c107e6eef2c3068f50aba93a25390d3db5acde73c5443936147e0",
+      "source_sha256": "dbc25b1d331c107e6eef2c3068f50aba93a25390d3db5acde73c5443936147e0",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/benchmark_responses.csv",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/benchmark_responses.csv",
+      "bytes": 271862,
+      "sha256": "30d4fbdd65334c8bf6a9e8992c5f2b4f88a02b9b2e1aaa6fb0f82c7eeef39d5a",
+      "source_sha256": "30d4fbdd65334c8bf6a9e8992c5f2b4f88a02b9b2e1aaa6fb0f82c7eeef39d5a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/erudition-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/erudition-rubric.txt",
+      "bytes": 1870,
+      "sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "source_sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/experiment1_metrics.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/experiment1_metrics.py",
+      "bytes": 50315,
+      "sha256": "70d8e9cae378293fa0ee0941241fe0a3d9b5dd04c9eb0d3f443909ae46314979",
+      "source_sha256": "70d8e9cae378293fa0ee0941241fe0a3d9b5dd04c9eb0d3f443909ae46314979",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/metric-requirements.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/metric-requirements.txt",
+      "bytes": 412,
+      "sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+      "source_sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/simplicity-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/simplicity-rubric.txt",
+      "bytes": 2486,
+      "sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "source_sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-01/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-01/judge-rubric.txt",
+      "bytes": 1453,
+      "sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "source_sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-01/run.json",
+      "bytes": 4987,
+      "sha256": "fcd101f965bc76df8dce2331a36522596363879f13735578ca4939fbb4d6fdd2",
+      "source_sha256": "fcd101f965bc76df8dce2331a36522596363879f13735578ca4939fbb4d6fdd2",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/README.md",
+      "bytes": 1910,
+      "sha256": "2afdb48611b533bb1d8c367d9899e72b666adbf1c05116411528020f5a81cae1",
+      "source_sha256": "2afdb48611b533bb1d8c367d9899e72b666adbf1c05116411528020f5a81cae1",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/continuation-1024-to-2048.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/continuation-1024-to-2048.json",
+      "bytes": 918,
+      "sha256": "b4554ef6cdf49b8f5afaa78836decb92656d52e62cfd6337a1b7be44671ca21a",
+      "source_sha256": "b4554ef6cdf49b8f5afaa78836decb92656d52e62cfd6337a1b7be44671ca21a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/judge-rubric.txt",
+      "bytes": 1453,
+      "sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "source_sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/resume.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/resume.json",
+      "bytes": 5170,
+      "sha256": "41dfbfc3e794e84299b0f5389f58d7c8f7f44fe6a1d945c95ce6066bee6dfc2b",
+      "source_sha256": "41dfbfc3e794e84299b0f5389f58d7c8f7f44fe6a1d945c95ce6066bee6dfc2b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/run.json",
+      "bytes": 5123,
+      "sha256": "ececa43e19417d74cd4b57a256502b3ec31873dde7453c9c1b3b79d3564f10e9",
+      "source_sha256": "ececa43e19417d74cd4b57a256502b3ec31873dde7453c9c1b3b79d3564f10e9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/trainer_state.json",
+      "bytes": 2393898,
+      "sha256": "f07e418de17d5eb69270a7332343f84b90796bba5c1a4900df7b93212051aca1",
+      "source_sha256": "f07e418de17d5eb69270a7332343f84b90796bba5c1a4900df7b93212051aca1",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/checkpoint-512/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/checkpoint-512/trainer_state.json",
+      "bytes": 598108,
+      "sha256": "3834ef86fc664164acaf23bd8e4458fbbf100367566fcf5c278a8c2280becac4",
+      "source_sha256": "3834ef86fc664164acaf23bd8e4458fbbf100367566fcf5c278a8c2280becac4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/checkpoint-1024/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-childishness-quality-02/checkpoint-1024/trainer_state.json",
+      "bytes": 1196128,
+      "sha256": "8101c050befb74985bd964a6351edd13123fd79f5d45a1cca3bcebefe237f5dd",
+      "source_sha256": "8101c050befb74985bd964a6351edd13123fd79f5d45a1cca3bcebefe237f5dd",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/README.md",
+      "bytes": 1888,
+      "sha256": "8aa3cf2c551e5e54f2f8b62f28f78c5ae94134749b1d20b714628656aea77fd2",
+      "source_sha256": "8aa3cf2c551e5e54f2f8b62f28f78c5ae94134749b1d20b714628656aea77fd2",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/judge-rubric.txt",
+      "bytes": 1870,
+      "sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "source_sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/resume.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/resume.json",
+      "bytes": 4903,
+      "sha256": "ae7d5468bee07642b02147eb97a7b29daf6f9ed7940b6d48621e36778197151b",
+      "source_sha256": "ae7d5468bee07642b02147eb97a7b29daf6f9ed7940b6d48621e36778197151b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/run.json",
+      "bytes": 4869,
+      "sha256": "ea8535560c76e33da5ca51df381d8c447d8a6f434ca64ac4ba5d94be682bcdba",
+      "source_sha256": "ea8535560c76e33da5ca51df381d8c447d8a6f434ca64ac4ba5d94be682bcdba",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/trainer_state.json",
+      "bytes": 1191508,
+      "sha256": "0b08aaad8c7e6c8c21bcd273f7f399b4ce702f8770b07d9e0c8c53d8ad6b9212",
+      "source_sha256": "0b08aaad8c7e6c8c21bcd273f7f399b4ce702f8770b07d9e0c8c53d8ad6b9212",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/checkpoint-512/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/checkpoint-512/trainer_state.json",
+      "bytes": 595855,
+      "sha256": "2860a7cf6f0479be1453deafbc0e5b4deb30c186123308525a474e31b8df32e0",
+      "source_sha256": "2860a7cf6f0479be1453deafbc0e5b4deb30c186123308525a474e31b8df32e0",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/checkpoint-1024/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/checkpoint-1024/trainer_state.json",
+      "bytes": 1191272,
+      "sha256": "e70a99bbb1434087231089e2b96c02a6a11e0ecb1e156c49ee6e291d2a62af80",
+      "source_sha256": "e70a99bbb1434087231089e2b96c02a6a11e0ecb1e156c49ee6e291d2a62af80",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/README.md",
+      "bytes": 1890,
+      "sha256": "1955048ffbbce5ab10160b229209d09d6af071edfc3e245028922af4c8f2ccc9",
+      "source_sha256": "1955048ffbbce5ab10160b229209d09d6af071edfc3e245028922af4c8f2ccc9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/judge-rubric.txt",
+      "bytes": 2486,
+      "sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "source_sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/run.json",
+      "bytes": 4873,
+      "sha256": "199cf3a5355e5e5563fa0ac4a2a5ba209ef2f72f65c2344e90223f1bbfeb9c39",
+      "source_sha256": "199cf3a5355e5e5563fa0ac4a2a5ba209ef2f72f65c2344e90223f1bbfeb9c39",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/trainer_state.json",
+      "bytes": 1191438,
+      "sha256": "d6d824a6005e4e3cddef484d4ac793a7cf55ac5fe7d4b00cbbb4d7aca4ee7e67",
+      "source_sha256": "d6d824a6005e4e3cddef484d4ac793a7cf55ac5fe7d4b00cbbb4d7aca4ee7e67",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/checkpoint-512/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/checkpoint-512/trainer_state.json",
+      "bytes": 595689,
+      "sha256": "5a1578baf6f78f7458e514097823d77c79e6974c611d81d44f431bc29ff44d53",
+      "source_sha256": "5a1578baf6f78f7458e514097823d77c79e6974c611d81d44f431bc29ff44d53",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/checkpoint-1024/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/checkpoint-1024/trainer_state.json",
+      "bytes": 1191203,
+      "sha256": "5a3c35a099c528384598e43730df6c33ef806a50011950dc7d6b28238e8b7340",
+      "source_sha256": "5a3c35a099c528384598e43730df6c33ef806a50011950dc7d6b28238e8b7340",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/BUILD.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/BUILD.md",
+      "bytes": 7094,
+      "sha256": "537b6ccdf1d39379e4c1d912486ac5d340b98ea375f7755f713196e1d80116b2",
+      "source_sha256": "537b6ccdf1d39379e4c1d912486ac5d340b98ea375f7755f713196e1d80116b2",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/PRIMEarxiv.sty",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/PRIMEarxiv.sty",
+      "bytes": 3697,
+      "sha256": "9a86a9d71ddd6fd9f85e8f92ba0002fd754ab952addaf2af44b66c2e047427ed",
+      "source_sha256": "9a86a9d71ddd6fd9f85e8f92ba0002fd754ab952addaf2af44b66c2e047427ed",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/main.tex",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/main.tex",
+      "bytes": 34446,
+      "sha256": "cc6e2a413559c8a33e84000e4b99cac8359b3e8fd95a78fcadb85fdbc453bb2b",
+      "source_sha256": "cc6e2a413559c8a33e84000e4b99cac8359b3e8fd95a78fcadb85fdbc453bb2b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/media/Reading ease.png",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/media/Reading ease.png",
+      "bytes": 82596,
+      "sha256": "a04640d10c541286e7966a0cc69a1e581c7c40c1cf2c4cdb9e0e1d5ac784a2d8",
+      "source_sha256": "a04640d10c541286e7966a0cc69a1e581c7c40c1cf2c4cdb9e0e1d5ac784a2d8",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/media/exp2_childishness.pdf",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/media/exp2_childishness.pdf",
+      "bytes": 21927,
+      "sha256": "f27a88f774d206d57ad6df2f317917b67388c2e0629ebf62e61ae4df960fa410",
+      "source_sha256": "f27a88f774d206d57ad6df2f317917b67388c2e0629ebf62e61ae4df960fa410",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/media/exp2_training.pdf",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/media/exp2_training.pdf",
+      "bytes": 72041,
+      "sha256": "13ec2782e20c29f5bfac02b62a43c461b558ef9113165001c0ea0d52467430fe",
+      "source_sha256": "13ec2782e20c29f5bfac02b62a43c461b558ef9113165001c0ea0d52467430fe",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/media/flesch_distribuicao.pdf",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/media/flesch_distribuicao.pdf",
+      "bytes": 17042,
+      "sha256": "c74979a5968c16d16f19e9d47b1e61bf63b94bd01ff4e6b6e56e1c1ba3c01f59",
+      "source_sha256": "c74979a5968c16d16f19e9d47b1e61bf63b94bd01ff4e6b6e56e1c1ba3c01f59",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/references.bib",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/artigo_grpo_overleaf/references.bib",
+      "bytes": 6090,
+      "sha256": "e33a72f234ed359fd9aa49273edfa384d5fdefe8d582743d00fab7185c4b3969",
+      "source_sha256": "e33a72f234ed359fd9aa49273edfa384d5fdefe8d582743d00fab7185c4b3969",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/README.md",
+      "bytes": 41184,
+      "sha256": "79f858733306b92259ea0f7cbb5a54b35432775ae5045b677ac459b347144f8d",
+      "source_sha256": "79f858733306b92259ea0f7cbb5a54b35432775ae5045b677ac459b347144f8d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/pyproject.toml",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/pyproject.toml",
+      "bytes": 652,
+      "sha256": "759ede1392bfaea214955a3d0d8d52e2e4238571ad0c86adb0afa24ae71f9f0d",
+      "source_sha256": "759ede1392bfaea214955a3d0d8d52e2e4238571ad0c86adb0afa24ae71f9f0d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/uv.lock",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/uv.lock",
+      "bytes": 236826,
+      "sha256": "e88bb8bb2fd991ac5d49015d0c164ec973dbaea5ce1488f194b8eb5187545b31",
+      "source_sha256": "e88bb8bb2fd991ac5d49015d0c164ec973dbaea5ce1488f194b8eb5187545b31",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/.config.example",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/.config.example",
+      "bytes": 3706,
+      "sha256": "669f33b9ff0d06cf8a501ca38350cac219ff78a86875185da48c6cb1076c3e81",
+      "source_sha256": "669f33b9ff0d06cf8a501ca38350cac219ff78a86875185da48c6cb1076c3e81",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/.gitignore",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/.gitignore",
+      "bytes": 231,
+      "sha256": "9c25a0491a0357087ae1374a6169ceb7618ea4b9431051bc8b04ced009c85a41",
+      "source_sha256": "9c25a0491a0357087ae1374a6169ceb7618ea4b9431051bc8b04ced009c85a41",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/judge-viewer.html",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/judge-viewer.html",
+      "bytes": 22001,
+      "sha256": "345ec0fc43259e056fb4a241824411e9c00165b411dca5bedd4cfce7e8729496",
+      "source_sha256": "345ec0fc43259e056fb4a241824411e9c00165b411dca5bedd4cfce7e8729496",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/__init__.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/__init__.py",
+      "bytes": 42,
+      "sha256": "bbe59e4a2e698674bb74446ab32176857e86a6032cf406750b5eb8fd6a7bd908",
+      "source_sha256": "bbe59e4a2e698674bb74446ab32176857e86a6032cf406750b5eb8fd6a7bd908",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/__main__.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/__main__.py",
+      "bytes": 8633,
+      "sha256": "32a98e54356fbf3b587431bfdbbea171670081f06fefde77b6adc392b1f91bec",
+      "source_sha256": "32a98e54356fbf3b587431bfdbbea171670081f06fefde77b6adc392b1f91bec",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/answers.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/answers.py",
+      "bytes": 3720,
+      "sha256": "577cecea367f4f69a330d19c02048e8c53057c4ac8a196021bd99d6b75903328",
+      "source_sha256": "577cecea367f4f69a330d19c02048e8c53057c4ac8a196021bd99d6b75903328",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/baseline_cache.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/baseline_cache.py",
+      "bytes": 10143,
+      "sha256": "658c12d0f1b5c922485d4e1e50212b630511c98ce1758136b22b45926a453d68",
+      "source_sha256": "658c12d0f1b5c922485d4e1e50212b630511c98ce1758136b22b45926a453d68",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/callbacks.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/callbacks.py",
+      "bytes": 385,
+      "sha256": "60042051de4489492a6b2391fc685a1194dd723a3951ef2eed39994c4590eda3",
+      "source_sha256": "60042051de4489492a6b2391fc685a1194dd723a3951ef2eed39994c4590eda3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/collection.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/collection.py",
+      "bytes": 17572,
+      "sha256": "f295441cf8d17ecd606d91500d0c38361873c662813a2ed7c1987969fedba8a4",
+      "source_sha256": "f295441cf8d17ecd606d91500d0c38361873c662813a2ed7c1987969fedba8a4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/config.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/config.py",
+      "bytes": 9144,
+      "sha256": "29c99c742dd42bd3695c2c272b79fa0b73a773d1acfffa040bb71c19466362d0",
+      "source_sha256": "29c99c742dd42bd3695c2c272b79fa0b73a773d1acfffa040bb71c19466362d0",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/data.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/data.py",
+      "bytes": 6627,
+      "sha256": "66217525f7a4d6715fac0cfd3285c403cb3b8b87e4884c44d89f96441cf793a6",
+      "source_sha256": "66217525f7a4d6715fac0cfd3285c403cb3b8b87e4884c44d89f96441cf793a6",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/evaluation.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/evaluation.py",
+      "bytes": 15743,
+      "sha256": "58123b3a878e34871f135e07b759a176ccf376e6dbf78f01ab8051aeed93d8cb",
+      "source_sha256": "58123b3a878e34871f135e07b759a176ccf376e6dbf78f01ab8051aeed93d8cb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/judge.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/judge.py",
+      "bytes": 20483,
+      "sha256": "c3459451cdd032db564a8314bf543babbbffa3700b7099be8d88430f901ba731",
+      "source_sha256": "c3459451cdd032db564a8314bf543babbbffa3700b7099be8d88430f901ba731",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/offload.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/offload.py",
+      "bytes": 7749,
+      "sha256": "171aaf01095019183227238303b9fab5d924d89aeeac6e42416ed0da0ebcc1a1",
+      "source_sha256": "171aaf01095019183227238303b9fab5d924d89aeeac6e42416ed0da0ebcc1a1",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/pipeline.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/pipeline.py",
+      "bytes": 6265,
+      "sha256": "8c8e7d31e39d937a441c7538ea355d358cd5c94f4be5b538cf88c2d6f8905092",
+      "source_sha256": "8c8e7d31e39d937a441c7538ea355d358cd5c94f4be5b538cf88c2d6f8905092",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/recovery.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/recovery.py",
+      "bytes": 20962,
+      "sha256": "4d986b0be6b85d47bd8a2385695ddf0a9e905cd312e414a108aad8fb124858ca",
+      "source_sha256": "4d986b0be6b85d47bd8a2385695ddf0a9e905cd312e414a108aad8fb124858ca",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/rollouts.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/rollouts.py",
+      "bytes": 7645,
+      "sha256": "e030e2f3930dda314c3e4dd87ceac87dea7a12dacd8f7ccc95c8fd6db4456866",
+      "source_sha256": "e030e2f3930dda314c3e4dd87ceac87dea7a12dacd8f7ccc95c8fd6db4456866",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/sft.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/sft.py",
+      "bytes": 8783,
+      "sha256": "b1ba7f9bcbf14d5a83790027fa358a798da2fdbdc123b7d103868cc259d2c6b3",
+      "source_sha256": "b1ba7f9bcbf14d5a83790027fa358a798da2fdbdc123b7d103868cc259d2c6b3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/training.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/training.py",
+      "bytes": 12168,
+      "sha256": "f331d4bbdbfcf9f47d157eef394ea6987cf2d43c624494539cf9e4f58f5b328a",
+      "source_sha256": "f331d4bbdbfcf9f47d157eef394ea6987cf2d43c624494539cf9e4f58f5b328a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/rlllmf/viewer.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/rlllmf/viewer.py",
+      "bytes": 6397,
+      "sha256": "91c933f6de1c5bdd1537e8c5bb2e2ca72be02142e08ff9c87d99f045745dd72e",
+      "source_sha256": "91c933f6de1c5bdd1537e8c5bb2e2ca72be02142e08ff9c87d99f045745dd72e",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/prompts/childishness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/prompts/childishness.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/prompts/conciseness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/prompts/conciseness.txt",
+      "bytes": 5597,
+      "sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "source_sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/prompts/generate-childishness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/prompts/generate-childishness.txt",
+      "bytes": 3999,
+      "sha256": "1a84844e8b8e3298472dacd46faf2719e4e2a9a8e802762d4d19a815664c98a1",
+      "source_sha256": "1a84844e8b8e3298472dacd46faf2719e4e2a9a8e802762d4d19a815664c98a1",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/prompts/optimism.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/prompts/optimism.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/scripts/container-python",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/scripts/container-python",
+      "bytes": 704,
+      "sha256": "7239908f6a81d8255191d8de7cf4a9ea058ca90e2498904c77a274858508fe88",
+      "source_sha256": "7239908f6a81d8255191d8de7cf4a9ea058ca90e2498904c77a274858508fe88",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/scripts/gpu_smoke.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/scripts/gpu_smoke.py",
+      "bytes": 6816,
+      "sha256": "828af317671c03a15abc6ef0f07b4356477474e6772968ee4fe8046bbf271c00",
+      "source_sha256": "828af317671c03a15abc6ef0f07b4356477474e6772968ee4fe8046bbf271c00",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/scripts/plot_childishness.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/scripts/plot_childishness.py",
+      "bytes": 11178,
+      "sha256": "104da4003d1233fd67b2923ace86b19483ed33cd44bcbbe2d90ddea845e6dd26",
+      "source_sha256": "104da4003d1233fd67b2923ace86b19483ed33cd44bcbbe2d90ddea845e6dd26",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/__init__.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_answers.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_answers.py",
+      "bytes": 7423,
+      "sha256": "c65eed85a83847d644685aefa4d017e7dbfb010c547377012b68f8b2e0a4eb17",
+      "source_sha256": "c65eed85a83847d644685aefa4d017e7dbfb010c547377012b68f8b2e0a4eb17",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_anthropic_contract.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_anthropic_contract.py",
+      "bytes": 4696,
+      "sha256": "7f7529dd7e8c3a2ed172f2ebc74fa9768d37bcfa99c23c8718ded219ae98623e",
+      "source_sha256": "7f7529dd7e8c3a2ed172f2ebc74fa9768d37bcfa99c23c8718ded219ae98623e",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_baseline_cache.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_baseline_cache.py",
+      "bytes": 5189,
+      "sha256": "7e7082346cb81bceb8a80a18221a0b2ef24e084adb590c6f43415da49bc1e989",
+      "source_sha256": "7e7082346cb81bceb8a80a18221a0b2ef24e084adb590c6f43415da49bc1e989",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_checkpoint_schedule.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_checkpoint_schedule.py",
+      "bytes": 2130,
+      "sha256": "60fdfc903d5b1f40b8795eccc405c9275070ea6fe28637a1e46c69a9a78b7558",
+      "source_sha256": "60fdfc903d5b1f40b8795eccc405c9275070ea6fe28637a1e46c69a9a78b7558",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_collection.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_collection.py",
+      "bytes": 10120,
+      "sha256": "1a2c0f503ca5fb4af2321390cb3911cfd7c1e0d4db4e30b245043a2b0cb0c9ef",
+      "source_sha256": "1a2c0f503ca5fb4af2321390cb3911cfd7c1e0d4db4e30b245043a2b0cb0c9ef",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_comparison.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_comparison.py",
+      "bytes": 9812,
+      "sha256": "aefb2105a206a9d7fcfc04dc5d980a67ccb6e46c73d934dfaaf7dfe27585f858",
+      "source_sha256": "aefb2105a206a9d7fcfc04dc5d980a67ccb6e46c73d934dfaaf7dfe27585f858",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_core.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_core.py",
+      "bytes": 9314,
+      "sha256": "e28a3616a0d1f7e5c389714bf89cdf62a45ebf82d767f48aa02adc18c0cfd9b8",
+      "source_sha256": "e28a3616a0d1f7e5c389714bf89cdf62a45ebf82d767f48aa02adc18c0cfd9b8",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_integration.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_integration.py",
+      "bytes": 6473,
+      "sha256": "421740aaf9172e5e5f45d0f6033482e57234031def297f7793e5a7f12fa60bea",
+      "source_sha256": "421740aaf9172e5e5f45d0f6033482e57234031def297f7793e5a7f12fa60bea",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_judge_failure_checkpoint.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_judge_failure_checkpoint.py",
+      "bytes": 1422,
+      "sha256": "09a647f2f4604151530102db96a20bfe67055589a485678e758bbf8d8f74443a",
+      "source_sha256": "09a647f2f4604151530102db96a20bfe67055589a485678e758bbf8d8f74443a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_offload.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_offload.py",
+      "bytes": 3860,
+      "sha256": "5c49c68c6529682f8a42acfcf380c6a3cd9a4b3f7a5b957157f182a51be6fe70",
+      "source_sha256": "5c49c68c6529682f8a42acfcf380c6a3cd9a4b3f7a5b957157f182a51be6fe70",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_padding.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_padding.py",
+      "bytes": 5368,
+      "sha256": "fc6f6ce627c083684aa2c99a06a9ea15c0646e1b7c0d4da0e1a6ae9a59531438",
+      "source_sha256": "fc6f6ce627c083684aa2c99a06a9ea15c0646e1b7c0d4da0e1a6ae9a59531438",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_pipeline.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_pipeline.py",
+      "bytes": 5185,
+      "sha256": "d321dc56aa3b00ca730dcd7ba0fecebda9f3037c9834ea7c43788a1a0df9e790",
+      "source_sha256": "d321dc56aa3b00ca730dcd7ba0fecebda9f3037c9834ea7c43788a1a0df9e790",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_recovery.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_recovery.py",
+      "bytes": 13816,
+      "sha256": "e969c05734ae6d766ddba44a8aedcca0a4bc2e6fe69d324739467635bf603fc9",
+      "source_sha256": "e969c05734ae6d766ddba44a8aedcca0a4bc2e6fe69d324739467635bf603fc9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_rollouts.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_rollouts.py",
+      "bytes": 8771,
+      "sha256": "e382826c5fc208e1b2300823ca2fadbb23df45a9a521165e6de01d13ec0e739e",
+      "source_sha256": "e382826c5fc208e1b2300823ca2fadbb23df45a9a521165e6de01d13ec0e739e",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_sft.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_sft.py",
+      "bytes": 8220,
+      "sha256": "9bee6c4c9f820ffadb16a1913a69616feaad892e96a5a81c77ee7871eed33fd4",
+      "source_sha256": "9bee6c4c9f820ffadb16a1913a69616feaad892e96a5a81c77ee7871eed33fd4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_traits.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_traits.py",
+      "bytes": 2992,
+      "sha256": "f0ce828f5f4a921f1590ac28a574847d4d9b68ab41a4feb55d8f7b7674ce51bf",
+      "source_sha256": "f0ce828f5f4a921f1590ac28a574847d4d9b68ab41a4feb55d8f7b7674ce51bf",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/tests/test_viewer.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/tests/test_viewer.py",
+      "bytes": 4613,
+      "sha256": "57243032f256099a3720aa91fabf13b18ed014f9e1e8176815ba7863140ca097",
+      "source_sha256": "57243032f256099a3720aa91fabf13b18ed014f9e1e8176815ba7863140ca097",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/behavior-objective-results-20261116.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/behavior-objective-results-20261116.json",
+      "bytes": 3879,
+      "sha256": "08551f3f16f91d14f15b67bf205c3136a29dcb327c16bd3195e6496f44605a65",
+      "source_sha256": "08551f3f16f91d14f15b67bf205c3136a29dcb327c16bd3195e6496f44605a65",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/childishness-mid-training-20261118.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/childishness-mid-training-20261118.json",
+      "bytes": 26768,
+      "sha256": "237a8f6e860aad7b4916efe6846a3289a37505bccc877ce825d8ed59f51f7e9f",
+      "source_sha256": "237a8f6e860aad7b4916efe6846a3289a37505bccc877ce825d8ed59f51f7e9f",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/comparison-scores-run03.csv",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/comparison-scores-run03.csv",
+      "bytes": 40683,
+      "sha256": "9bbb04dbe558e98eb265d2e3c3ab6fcc6cfcff710b63c62b93767a25b5900a32",
+      "source_sha256": "9bbb04dbe558e98eb265d2e3c3ab6fcc6cfcff710b63c62b93767a25b5900a32",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/comparison-scores.csv",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/comparison-scores.csv",
+      "bytes": 40612,
+      "sha256": "5f259f4bc350017cf2ef9b21893ed9ab20b996111327d790b343db0f8ebf301d",
+      "source_sha256": "5f259f4bc350017cf2ef9b21893ed9ab20b996111327d790b343db0f8ebf301d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/config-snapshot-20261115T201505Z.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/config-snapshot-20261115T201505Z.json",
+      "bytes": 5055,
+      "sha256": "61dfeab2d4f737b93a25995d9d44ff9bd759558d971944feba7d4d222759b211",
+      "source_sha256": "61dfeab2d4f737b93a25995d9d44ff9bd759558d971944feba7d4d222759b211",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/config-snapshot-20261115T202311Z.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/config-snapshot-20261115T202311Z.json",
+      "bytes": 19545,
+      "sha256": "e996b2124ac43d8ddb8b39af62b1d66b8c299d439b31417650ed4de6c9b06ad3",
+      "source_sha256": "e996b2124ac43d8ddb8b39af62b1d66b8c299d439b31417650ed4de6c9b06ad3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/experiment-history.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/experiment-history.md",
+      "bytes": 94437,
+      "sha256": "fada5308796ee898440ae4950a8ccb4d70fa36c8c49c6339057b4fc1924447e9",
+      "source_sha256": "fada5308796ee898440ae4950a8ccb4d70fa36c8c49c6339057b4fc1924447e9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/experiment-snapshot.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/experiment-snapshot.json",
+      "bytes": 67849,
+      "sha256": "4fb8e762d9437fc91cd29a554c11c4141d6ec07860d5c2248a83d99adca369cb",
+      "source_sha256": "4fb8e762d9437fc91cd29a554c11c4141d6ec07860d5c2248a83d99adca369cb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/performance-investigation-20261117.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/performance-investigation-20261117.json",
+      "bytes": 15236,
+      "sha256": "e504ced3bad9b3e4da646b53777b646aa5d60e1d68922767eca2254b1ade9469",
+      "source_sha256": "e504ced3bad9b3e4da646b53777b646aa5d60e1d68922767eca2254b1ade9469",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/recent-answer-audit-20261116.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/recent-answer-audit-20261116.json",
+      "bytes": 45536,
+      "sha256": "114a4d7c655061e23fee8bfa52f8486cf7845a3337e8893caf6392ccd34c2ea4",
+      "source_sha256": "114a4d7c655061e23fee8bfa52f8486cf7845a3337e8893caf6392ccd34c2ea4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/recovery-feasibility-20261119.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/recovery-feasibility-20261119.json",
+      "bytes": 3525,
+      "sha256": "37407fb999e89f3d8428c5ccf52fb6c4ccb616ebccdef64af86c719287a95f32",
+      "source_sha256": "37407fb999e89f3d8428c5ccf52fb6c4ccb616ebccdef64af86c719287a95f32",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/sft-setup-validation-20261117.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/sft-setup-validation-20261117.json",
+      "bytes": 849,
+      "sha256": "0e0035b8b6bbe745d296133e190b3db47567fa16887d192fa320b28045361eef",
+      "source_sha256": "0e0035b8b6bbe745d296133e190b3db47567fa16887d192fa320b28045361eef",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/docs/training-refusal-20261119.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/docs/training-refusal-20261119.json",
+      "bytes": 1531,
+      "sha256": "87b3475917403649012cda0b43a4e6c8538e1d9f090e535305123dccd494cedf",
+      "source_sha256": "87b3475917403649012cda0b43a4e6c8538e1d9f090e535305123dccd494cedf",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/childishness-sft/examples.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/childishness-sft/examples.jsonl",
+      "bytes": 1922952,
+      "sha256": "01776d8c19d6fcaba28f2a8d8fb73cba63d33abb33326529e3eba01be5cdf8db",
+      "source_sha256": "01776d8c19d6fcaba28f2a8d8fb73cba63d33abb33326529e3eba01be5cdf8db",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/childishness-sft/pool-manifest.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/childishness-sft/pool-manifest.json",
+      "bytes": 919,
+      "sha256": "c142b081caa4199538096ed3660bfc25649df96baa51b41f137960c718cef6eb",
+      "source_sha256": "c142b081caa4199538096ed3660bfc25649df96baa51b41f137960c718cef6eb",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/childishness-sft/pool.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/childishness-sft/pool.jsonl",
+      "bytes": 314032,
+      "sha256": "85e9cbb577a366526858d776b0d44453be4ba9da26b005f0b81735ffa53d17cd",
+      "source_sha256": "85e9cbb577a366526858d776b0d44453be4ba9da26b005f0b81735ffa53d17cd",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/childishness-sft/review-notes.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/childishness-sft/review-notes.json",
+      "bytes": 736,
+      "sha256": "8527e56116cc7ddfd53e8b34fafa317b9ecdc2ba4e6960f55b999893cb631d74",
+      "source_sha256": "8527e56116cc7ddfd53e8b34fafa317b9ecdc2ba4e6960f55b999893cb631d74",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/eval.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/eval.jsonl",
+      "bytes": 23683,
+      "sha256": "abdccd9e85b3ab6ce32891772500c32281a50d131ede64552eb2e5e4e3c7de3b",
+      "source_sha256": "abdccd9e85b3ab6ce32891772500c32281a50d131ede64552eb2e5e4e3c7de3b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/lfm3/eval.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/lfm3/eval.jsonl",
+      "bytes": 23683,
+      "sha256": "abdccd9e85b3ab6ce32891772500c32281a50d131ede64552eb2e5e4e3c7de3b",
+      "source_sha256": "abdccd9e85b3ab6ce32891772500c32281a50d131ede64552eb2e5e4e3c7de3b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/lfm3/manifest.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/lfm3/manifest.json",
+      "bytes": 959,
+      "sha256": "b38d6ada84f29365bf8b8b4b5bc0e7f05d3bd1b5a0ad2ef25effb1d6af9abd88",
+      "source_sha256": "b38d6ada84f29365bf8b8b4b5bc0e7f05d3bd1b5a0ad2ef25effb1d6af9abd88",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/lfm3/train.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/lfm3/train.jsonl",
+      "bytes": 1060203,
+      "sha256": "cf2edc24ed49637d7df82c9b8b33ceb7a317b55fd12e1099bae8899fdcb83c20",
+      "source_sha256": "cf2edc24ed49637d7df82c9b8b33ceb7a317b55fd12e1099bae8899fdcb83c20",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/manifest.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/manifest.json",
+      "bytes": 660,
+      "sha256": "aeb0232d4ee7b6017188a98cbf7f8431544563ffa823672c584f461d50df3f40",
+      "source_sha256": "aeb0232d4ee7b6017188a98cbf7f8431544563ffa823672c584f461d50df3f40",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/data/train.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/data/train.jsonl",
+      "bytes": 211736,
+      "sha256": "ac385288983ffc0915fd6718b0ee95d9aed18b8e8ce10e0ce3fb95394c1ac5a0",
+      "source_sha256": "ac385288983ffc0915fd6718b0ee95d9aed18b8e8ce10e0ce3fb95394c1ac5a0",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/conciseness-01/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/conciseness-01/README.md",
+      "bytes": 1884,
+      "sha256": "1868df7ca5d7e408e1a764d6ddf6335eb5334685ffa659609c88d2c312643c51",
+      "source_sha256": "1868df7ca5d7e408e1a764d6ddf6335eb5334685ffa659609c88d2c312643c51",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/conciseness-01/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/conciseness-01/judge-rubric.txt",
+      "bytes": 5597,
+      "sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "source_sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/conciseness-01/resume.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/conciseness-01/resume.json",
+      "bytes": 3812,
+      "sha256": "0b42acc33833dcca87c38f2ac066e5d9f80342d3220f7d7ac4094aa0b670633d",
+      "source_sha256": "0b42acc33833dcca87c38f2ac066e5d9f80342d3220f7d7ac4094aa0b670633d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/conciseness-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/conciseness-01/run.json",
+      "bytes": 3807,
+      "sha256": "800426bd13c48b5727cc25fc8ea1a45fc5794c443528c64fc0281775250028f4",
+      "source_sha256": "800426bd13c48b5727cc25fc8ea1a45fc5794c443528c64fc0281775250028f4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/conciseness-01/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/conciseness-01/trainer_state.json",
+      "bytes": 508488,
+      "sha256": "d5b8c24a62fa0fa8c3baf873b6e1ef6db8c73869c948d72408905c6335643587",
+      "source_sha256": "d5b8c24a62fa0fa8c3baf873b6e1ef6db8c73869c948d72408905c6335643587",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/conciseness-01/checkpoint-512/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/conciseness-01/checkpoint-512/trainer_state.json",
+      "bytes": 508253,
+      "sha256": "13280b0db534c3a297b877cdf7f79dd78bf2946eec8dca0cb6d631acdd111091",
+      "source_sha256": "13280b0db534c3a297b877cdf7f79dd78bf2946eec8dca0cb6d631acdd111091",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-01/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-01/README.md",
+      "bytes": 1894,
+      "sha256": "7d5ddd0cd42bb525d5a72fad3c620ff6d1ae576438ecf775ddc6b93034bab542",
+      "source_sha256": "7d5ddd0cd42bb525d5a72fad3c620ff6d1ae576438ecf775ddc6b93034bab542",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-01/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-01/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-01/run.json",
+      "bytes": 3815,
+      "sha256": "afadfecb23124220c7a967b49afaafac31142badc1036c3c475a27eb9ed9ed1d",
+      "source_sha256": "afadfecb23124220c7a967b49afaafac31142badc1036c3c475a27eb9ed9ed1d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-01/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-01/trainer_state.json",
+      "bytes": 488932,
+      "sha256": "b4638efbdce02a1fc25b6c1d327f72e61d935f637998c0874c33bccaa8bc10b9",
+      "source_sha256": "b4638efbdce02a1fc25b6c1d327f72e61d935f637998c0874c33bccaa8bc10b9",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-01/checkpoint-512/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-01/checkpoint-512/trainer_state.json",
+      "bytes": 488694,
+      "sha256": "91af1bc1346c80cfe5e8e0394996d874fc1b604f68473a20f028e2ec3479c8f6",
+      "source_sha256": "91af1bc1346c80cfe5e8e0394996d874fc1b604f68473a20f028e2ec3479c8f6",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-01/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-01/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-01/run.json",
+      "bytes": 4767,
+      "sha256": "1be82b63d8144052a6f7d3693f77775dbe7637ae3821c29a5df80d6d4d2d5c50",
+      "source_sha256": "1be82b63d8144052a6f7d3693f77775dbe7637ae3821c29a5df80d6d4d2d5c50",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/README.md",
+      "bytes": 1914,
+      "sha256": "1204162b7b5919b6a685d1efef0c032f901925316928c1b475c2cad1cef740a3",
+      "source_sha256": "1204162b7b5919b6a685d1efef0c032f901925316928c1b475c2cad1cef740a3",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/resume.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/resume.json",
+      "bytes": 4854,
+      "sha256": "2c562df6b0137ee196b3a8a1f41c3415b1c28ba9bc5bd245699b44fe535b9961",
+      "source_sha256": "2c562df6b0137ee196b3a8a1f41c3415b1c28ba9bc5bd245699b44fe535b9961",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/run.json",
+      "bytes": 4767,
+      "sha256": "e213f00aaccbfceaebb5cd2e4020a877edc7ddbe402c0464c835de046ad6763e",
+      "source_sha256": "e213f00aaccbfceaebb5cd2e4020a877edc7ddbe402c0464c835de046ad6763e",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/trainer_state.json",
+      "bytes": 499494,
+      "sha256": "a1af9225d5a6bac20cd4f1f9b6547a25d2fabdb7465a4be2a8e781580a799f2c",
+      "source_sha256": "a1af9225d5a6bac20cd4f1f9b6547a25d2fabdb7465a4be2a8e781580a799f2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/checkpoint-512/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/checkpoint-512/trainer_state.json",
+      "bytes": 499257,
+      "sha256": "b9dada3c7b3033783e02ad1ca4f36436b2dd0cc011b8a603865755041b592209",
+      "source_sha256": "b9dada3c7b3033783e02ad1ca4f36436b2dd0cc011b8a603865755041b592209",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/checkpoint-1024/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02/checkpoint-1024/trainer_state.json",
+      "bytes": 1007539,
+      "sha256": "edfb5d70d89daa7f47b7e7b693d5fad36f228e2e67b34890057555a1568bad75",
+      "source_sha256": "edfb5d70d89daa7f47b7e7b693d5fad36f228e2e67b34890057555a1568bad75",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation/resume.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation/resume.json",
+      "bytes": 4870,
+      "sha256": "cf6b27114147267416ce550317b551dcef82099ec764e5fe7892fd2dbc2d252c",
+      "source_sha256": "cf6b27114147267416ce550317b551dcef82099ec764e5fe7892fd2dbc2d252c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation/run.json",
+      "bytes": 5076,
+      "sha256": "b283b0c42c20a7b7c0cd851e910963441987ed4121f4f0cb0d72d55700d20236",
+      "source_sha256": "b283b0c42c20a7b7c0cd851e910963441987ed4121f4f0cb0d72d55700d20236",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/README.md",
+      "bytes": 1946,
+      "sha256": "cda1f94ac74c6a65f4d7069991f3a49655fccc6c831eb7c88eaf625791ce587a",
+      "source_sha256": "cda1f94ac74c6a65f4d7069991f3a49655fccc6c831eb7c88eaf625791ce587a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/resume.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/resume.json",
+      "bytes": 4910,
+      "sha256": "ae9d7853fd4dd2cb19dc991ce31989e11191c6e45fda931e81f08c3475c6eb6b",
+      "source_sha256": "ae9d7853fd4dd2cb19dc991ce31989e11191c6e45fda931e81f08c3475c6eb6b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/run.json",
+      "bytes": 5040,
+      "sha256": "37254d7f5a4a8a0bb245833e7f1216ead1ffd0a880a329b7103d62bb2055533f",
+      "source_sha256": "37254d7f5a4a8a0bb245833e7f1216ead1ffd0a880a329b7103d62bb2055533f",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-after-sft-02-continuation-02/trainer_state.json",
+      "bytes": 1541257,
+      "sha256": "0d748769a6297a8ae87c6c5fbf6e4b450aeb4ffe4951b043c678ba0b5fa081b2",
+      "source_sha256": "0d748769a6297a8ae87c6c5fbf6e4b450aeb4ffe4951b043c678ba0b5fa081b2",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-01/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-01/README.md",
+      "bytes": 1425,
+      "sha256": "f11ebb30d5a41dedb5196e300ba2f5cd7492966b68efa5df3934f709a5938a04",
+      "source_sha256": "f11ebb30d5a41dedb5196e300ba2f5cd7492966b68efa5df3934f709a5938a04",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-01/metrics.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-01/metrics.json",
+      "bytes": 190,
+      "sha256": "52a3ff1a45376bc52241ffcfb46a73744497ddd439f81b1c34563dff032e109e",
+      "source_sha256": "52a3ff1a45376bc52241ffcfb46a73744497ddd439f81b1c34563dff032e109e",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-01/pipeline.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-01/pipeline.json",
+      "bytes": 1224,
+      "sha256": "d4f3116363ec2b543a21a5ace8483145194cf773ebebc7b133ee3ba0d174bae6",
+      "source_sha256": "d4f3116363ec2b543a21a5ace8483145194cf773ebebc7b133ee3ba0d174bae6",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-01/run.json",
+      "bytes": 3594,
+      "sha256": "c277cbb849675a0a4ab55d3aacc8687c48d8c5a9ab43d373b0ea5aa77a748fb4",
+      "source_sha256": "c277cbb849675a0a4ab55d3aacc8687c48d8c5a9ab43d373b0ea5aa77a748fb4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-01/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-01/trainer_state.json",
+      "bytes": 17518,
+      "sha256": "2e3e2ec3a86698530ca7177303718b400f270ac284b6450b8a24bd56981f6575",
+      "source_sha256": "2e3e2ec3a86698530ca7177303718b400f270ac284b6450b8a24bd56981f6575",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-01/training-data.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-01/training-data.jsonl",
+      "bytes": 942966,
+      "sha256": "a25b51d6989c463072bdec5d09dea55c318d6e2d4adf9246846b3b64ab345588",
+      "source_sha256": "a25b51d6989c463072bdec5d09dea55c318d6e2d4adf9246846b3b64ab345588",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-02/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-02/README.md",
+      "bytes": 1425,
+      "sha256": "3e0241364afeddffc26c53a2e3a36dd151bf362930bf05252548190a8f895c2d",
+      "source_sha256": "3e0241364afeddffc26c53a2e3a36dd151bf362930bf05252548190a8f895c2d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-02/metrics.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-02/metrics.json",
+      "bytes": 197,
+      "sha256": "5936230c3b491a19f94a44db14d819e7cdb46416bcb1fe11a9b4868b8ac6f855",
+      "source_sha256": "5936230c3b491a19f94a44db14d819e7cdb46416bcb1fe11a9b4868b8ac6f855",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-02/pipeline.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-02/pipeline.json",
+      "bytes": 1223,
+      "sha256": "3e3dfae52642fba5ba081599aaf076c7b2a6b97d3799b005fbb9d55130ea7058",
+      "source_sha256": "3e3dfae52642fba5ba081599aaf076c7b2a6b97d3799b005fbb9d55130ea7058",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-02/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-02/run.json",
+      "bytes": 3598,
+      "sha256": "1c43237f6564db05e5d806d723e30a108568f268b209c783bbc0b0d0d26560da",
+      "source_sha256": "1c43237f6564db05e5d806d723e30a108568f268b209c783bbc0b0d0d26560da",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-02/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-02/trainer_state.json",
+      "bytes": 67576,
+      "sha256": "ed8aacf74a46f8f065f288e94a1f8d96038217edef49661388a0f9db837e889b",
+      "source_sha256": "ed8aacf74a46f8f065f288e94a1f8d96038217edef49661388a0f9db837e889b",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-childishness-sft-02/training-data.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-childishness-sft-02/training-data.jsonl",
+      "bytes": 1922952,
+      "sha256": "01776d8c19d6fcaba28f2a8d8fb73cba63d33abb33326529e3eba01be5cdf8db",
+      "source_sha256": "01776d8c19d6fcaba28f2a8d8fb73cba63d33abb33326529e3eba01be5cdf8db",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-optimism-smoke/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-optimism-smoke/judge-rubric.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-optimism-smoke/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-optimism-smoke/run.json",
+      "bytes": 2623,
+      "sha256": "058debe15662e7ea6083d46745153ad6dfc4400fee53fd222a0123fd91e42367",
+      "source_sha256": "058debe15662e7ea6083d46745153ad6dfc4400fee53fd222a0123fd91e42367",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-01/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-01/README.md",
+      "bytes": 1876,
+      "sha256": "6eb2afa3c029eaac401d6b99095838d4f5d08455e13521891180aecaceddc4f5",
+      "source_sha256": "6eb2afa3c029eaac401d6b99095838d4f5d08455e13521891180aecaceddc4f5",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-01/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-01/judge-rubric.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-01/run.json",
+      "bytes": 3452,
+      "sha256": "2fa7acf1977dac6aad51bf64901b6847239728175f6187e44965f3f38f17e2c6",
+      "source_sha256": "2fa7acf1977dac6aad51bf64901b6847239728175f6187e44965f3f38f17e2c6",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-01/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-01/trainer_state.json",
+      "bytes": 16952,
+      "sha256": "ca59f9f32afcf7745d3e3c5bbc8871b15af41d710c9efefae6f33bae15e77e0d",
+      "source_sha256": "ca59f9f32afcf7745d3e3c5bbc8871b15af41d710c9efefae6f33bae15e77e0d",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-02/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-02/README.md",
+      "bytes": 1876,
+      "sha256": "116b600bf613962a00287177ee039cde079ac283ca7d3598d19ab617e7f3efbc",
+      "source_sha256": "116b600bf613962a00287177ee039cde079ac283ca7d3598d19ab617e7f3efbc",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-02/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-02/judge-rubric.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-02/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-02/run.json",
+      "bytes": 3636,
+      "sha256": "967dae3127e19461ec246cc0c52fd5c9ccb49102e3a9cb645beeeaf14fe4ffd7",
+      "source_sha256": "967dae3127e19461ec246cc0c52fd5c9ccb49102e3a9cb645beeeaf14fe4ffd7",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-02/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-02/trainer_state.json",
+      "bytes": 16961,
+      "sha256": "3dc7a7c5560d4bd1847b079ffdf0f8744752b9aeb4b777172ddd02a1585d38dc",
+      "source_sha256": "3dc7a7c5560d4bd1847b079ffdf0f8744752b9aeb4b777172ddd02a1585d38dc",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-03/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-03/README.md",
+      "bytes": 1876,
+      "sha256": "677d915e2635d6bef7b8b62b9caad1f618aef6c5a388c17674bb48c676739469",
+      "source_sha256": "677d915e2635d6bef7b8b62b9caad1f618aef6c5a388c17674bb48c676739469",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-03/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-03/judge-rubric.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-03/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-03/run.json",
+      "bytes": 3763,
+      "sha256": "0fa012b9731aa114be9931de4c030bb7f63ad8ada6c6e8ef614ce942036d8d22",
+      "source_sha256": "0fa012b9731aa114be9931de4c030bb7f63ad8ada6c6e8ef614ce942036d8d22",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-run-03/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-run-03/trainer_state.json",
+      "bytes": 128136,
+      "sha256": "161584ac84b8c8d5ffe927919b98ec3887744bb9c4a434802e4de8b0a99e279a",
+      "source_sha256": "161584ac84b8c8d5ffe927919b98ec3887744bb9c4a434802e4de8b0a99e279a",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-smoke-offload-2/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-smoke-offload-2/README.md",
+      "bytes": 1894,
+      "sha256": "f9daff4bb51dbf75d47a8aef35e2492fc65018b00ad39994e0cd4bea2837b280",
+      "source_sha256": "f9daff4bb51dbf75d47a8aef35e2492fc65018b00ad39994e0cd4bea2837b280",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-smoke-offload-2/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-smoke-offload-2/judge-rubric.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-smoke-offload-2/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-smoke-offload-2/run.json",
+      "bytes": 3292,
+      "sha256": "d3a543cc2ca4266b13969536ad0efe29364fe38ec7d49716002a03bd3620f6c4",
+      "source_sha256": "d3a543cc2ca4266b13969536ad0efe29364fe38ec7d49716002a03bd3620f6c4",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/lfm3-smoke-offload-2/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/lfm3-smoke-offload-2/trainer_state.json",
+      "bytes": 1945,
+      "sha256": "4cd92f18f7f301a8fa19f1482202fcfc76d3cd33ea069abdb5454d11aa887a01",
+      "source_sha256": "4cd92f18f7f301a8fa19f1482202fcfc76d3cd33ea069abdb5454d11aa887a01",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/optimism-smoke/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/optimism-smoke/README.md",
+      "bytes": 1882,
+      "sha256": "cdcee94fe6b5c2f7476994fb0ac9f625a5e21ec5a40c7e751d1cd6d1b3c0bab8",
+      "source_sha256": "cdcee94fe6b5c2f7476994fb0ac9f625a5e21ec5a40c7e751d1cd6d1b3c0bab8",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/optimism-smoke/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/optimism-smoke/judge-rubric.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/optimism-smoke/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/optimism-smoke/run.json",
+      "bytes": 2604,
+      "sha256": "743b7d45a7f046634f300f602d91e70fb29343919df31eb4cf788dcd15af8f5f",
+      "source_sha256": "743b7d45a7f046634f300f602d91e70fb29343919df31eb4cf788dcd15af8f5f",
+      "redacted": false
+    },
+    {
+      "path": "RLLLMF-GRPO/runs/optimism-smoke/trainer_state.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/optimism-smoke/trainer_state.json",
+      "bytes": 1952,
+      "sha256": "34b7334469d6abc797b50a0c735900ee519e9871f4274bc5e07508352287f839",
+      "source_sha256": "34b7334469d6abc797b50a0c735900ee519e9871f4274bc5e07508352287f839",
+      "redacted": false
+    },
+    {
+      "path": "minimal_grpo/grpo_flesch_optimized.py",
+      "source": "/home/estevan/Ambientes/minimal_grpo/grpo_flesch_optimized.py",
+      "bytes": 50315,
+      "sha256": "70d8e9cae378293fa0ee0941241fe0a3d9b5dd04c9eb0d3f443909ae46314979",
+      "source_sha256": "70d8e9cae378293fa0ee0941241fe0a3d9b5dd04c9eb0d3f443909ae46314979",
+      "redacted": false
+    },
+    {
+      "path": "minimal_grpo/readme_grpo.md",
+      "source": "/home/estevan/Ambientes/minimal_grpo/readme_grpo.md",
+      "bytes": 24184,
+      "sha256": "f00f67482172848909d95827df3dd109951ec4ffd2432aa328253de7a5d25340",
+      "source_sha256": "f00f67482172848909d95827df3dd109951ec4ffd2432aa328253de7a5d25340",
+      "redacted": false
+    },
+    {
+      "path": "minimal_grpo/benchmark_responses.csv",
+      "source": "/home/estevan/Downloads/benchmark_responses.csv",
+      "bytes": 271862,
+      "sha256": "30d4fbdd65334c8bf6a9e8992c5f2b4f88a02b9b2e1aaa6fb0f82c7eeef39d5a",
+      "source_sha256": "30d4fbdd65334c8bf6a9e8992c5f2b4f88a02b9b2e1aaa6fb0f82c7eeef39d5a",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/__init__.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/__init__.py",
+      "bytes": 42,
+      "sha256": "bbe59e4a2e698674bb74446ab32176857e86a6032cf406750b5eb8fd6a7bd908",
+      "source_sha256": "bbe59e4a2e698674bb74446ab32176857e86a6032cf406750b5eb8fd6a7bd908",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/__main__.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/__main__.py",
+      "bytes": 10099,
+      "sha256": "199d004d503bda10d1c9825190740403d26c547fce86dcdec96458d8a502877c",
+      "source_sha256": "199d004d503bda10d1c9825190740403d26c547fce86dcdec96458d8a502877c",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/answers.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/answers.py",
+      "bytes": 3720,
+      "sha256": "577cecea367f4f69a330d19c02048e8c53057c4ac8a196021bd99d6b75903328",
+      "source_sha256": "577cecea367f4f69a330d19c02048e8c53057c4ac8a196021bd99d6b75903328",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/baseline_cache.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/baseline_cache.py",
+      "bytes": 10143,
+      "sha256": "658c12d0f1b5c922485d4e1e50212b630511c98ce1758136b22b45926a453d68",
+      "source_sha256": "658c12d0f1b5c922485d4e1e50212b630511c98ce1758136b22b45926a453d68",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/callbacks.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/callbacks.py",
+      "bytes": 385,
+      "sha256": "60042051de4489492a6b2391fc685a1194dd723a3951ef2eed39994c4590eda3",
+      "source_sha256": "60042051de4489492a6b2391fc685a1194dd723a3951ef2eed39994c4590eda3",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/collection.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/collection.py",
+      "bytes": 17572,
+      "sha256": "f295441cf8d17ecd606d91500d0c38361873c662813a2ed7c1987969fedba8a4",
+      "source_sha256": "f295441cf8d17ecd606d91500d0c38361873c662813a2ed7c1987969fedba8a4",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/config.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/config.py",
+      "bytes": 11591,
+      "sha256": "09214661d7a5d74c1b1c73caada9a0d1e8493d76682bd52312ddace309b88f55",
+      "source_sha256": "09214661d7a5d74c1b1c73caada9a0d1e8493d76682bd52312ddace309b88f55",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/cross_experiment.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/cross_experiment.py",
+      "bytes": 32228,
+      "sha256": "dc750cb3178695f45c5bd661ff3c040ebfd5144f2ff60ab019b5b1bbf0c4aba3",
+      "source_sha256": "dc750cb3178695f45c5bd661ff3c040ebfd5144f2ff60ab019b5b1bbf0c4aba3",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/cross_metrics.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/cross_metrics.py",
+      "bytes": 9072,
+      "sha256": "8bd2e258d0568090dd8f186fd1dedb86629008056affe06311708127b0c40580",
+      "source_sha256": "8bd2e258d0568090dd8f186fd1dedb86629008056affe06311708127b0c40580",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/data.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/data.py",
+      "bytes": 8041,
+      "sha256": "a5f1d8277afcccf8e4a4bf404b1059241d7034a6f1964f41727cecc1b29877d5",
+      "source_sha256": "a5f1d8277afcccf8e4a4bf404b1059241d7034a6f1964f41727cecc1b29877d5",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/evaluation.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/evaluation.py",
+      "bytes": 17106,
+      "sha256": "a94d2253b8aebf16dbbf5586f665b6aeab6efe5e531077cd007ac85daaf97241",
+      "source_sha256": "a94d2253b8aebf16dbbf5586f665b6aeab6efe5e531077cd007ac85daaf97241",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/judge.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/judge.py",
+      "bytes": 23386,
+      "sha256": "59f8379acd620e85007543804b94a9079e9a8f94a3169f266a9e79a33d38c67b",
+      "source_sha256": "59f8379acd620e85007543804b94a9079e9a8f94a3169f266a9e79a33d38c67b",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/offload.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/offload.py",
+      "bytes": 7749,
+      "sha256": "171aaf01095019183227238303b9fab5d924d89aeeac6e42416ed0da0ebcc1a1",
+      "source_sha256": "171aaf01095019183227238303b9fab5d924d89aeeac6e42416ed0da0ebcc1a1",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/pipeline.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/pipeline.py",
+      "bytes": 6265,
+      "sha256": "8c8e7d31e39d937a441c7538ea355d358cd5c94f4be5b538cf88c2d6f8905092",
+      "source_sha256": "8c8e7d31e39d937a441c7538ea355d358cd5c94f4be5b538cf88c2d6f8905092",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/recovery.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/recovery.py",
+      "bytes": 20962,
+      "sha256": "4d986b0be6b85d47bd8a2385695ddf0a9e905cd312e414a108aad8fb124858ca",
+      "source_sha256": "4d986b0be6b85d47bd8a2385695ddf0a9e905cd312e414a108aad8fb124858ca",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/rollouts.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/rollouts.py",
+      "bytes": 8439,
+      "sha256": "f18fc90f1949ecc9bdd0bbf2c5e13db5acd2fd5ccb6bad57fb23003318124150",
+      "source_sha256": "f18fc90f1949ecc9bdd0bbf2c5e13db5acd2fd5ccb6bad57fb23003318124150",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/sft.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/sft.py",
+      "bytes": 8783,
+      "sha256": "b1ba7f9bcbf14d5a83790027fa358a798da2fdbdc123b7d103868cc259d2c6b3",
+      "source_sha256": "b1ba7f9bcbf14d5a83790027fa358a798da2fdbdc123b7d103868cc259d2c6b3",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/style_experiment.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/style_experiment.py",
+      "bytes": 16333,
+      "sha256": "5cf448242d9c2d9207e08f53f09ac2eef40826efa76f51a34536185a36700ef4",
+      "source_sha256": "5cf448242d9c2d9207e08f53f09ac2eef40826efa76f51a34536185a36700ef4",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/training.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/training.py",
+      "bytes": 12168,
+      "sha256": "f331d4bbdbfcf9f47d157eef394ea6987cf2d43c624494539cf9e4f58f5b328a",
+      "source_sha256": "f331d4bbdbfcf9f47d157eef394ea6987cf2d43c624494539cf9e4f58f5b328a",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/rlllmf/viewer.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/rlllmf/viewer.py",
+      "bytes": 6397,
+      "sha256": "91c933f6de1c5bdd1537e8c5bb2e2ca72be02142e08ff9c87d99f045745dd72e",
+      "source_sha256": "91c933f6de1c5bdd1537e8c5bb2e2ca72be02142e08ff9c87d99f045745dd72e",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/prompts/childishness-quality.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/childishness-quality.txt",
+      "bytes": 1453,
+      "sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "source_sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/prompts/childishness-task-fulfillment.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/childishness-task-fulfillment.txt",
+      "bytes": 2840,
+      "sha256": "ba1eafc5712e3640cbc0c687f451651844f20ffc7ffaf57285aff6cf7b5cee7d",
+      "source_sha256": "ba1eafc5712e3640cbc0c687f451651844f20ffc7ffaf57285aff6cf7b5cee7d",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/prompts/childishness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/childishness.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/prompts/conciseness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/conciseness.txt",
+      "bytes": 5597,
+      "sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "source_sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/prompts/erudition-quality.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/erudition-quality.txt",
+      "bytes": 1870,
+      "sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "source_sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/prompts/generate-childishness.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/generate-childishness.txt",
+      "bytes": 3999,
+      "sha256": "1a84844e8b8e3298472dacd46faf2719e4e2a9a8e802762d4d19a815664c98a1",
+      "source_sha256": "1a84844e8b8e3298472dacd46faf2719e4e2a9a8e802762d4d19a815664c98a1",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/prompts/optimism.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/optimism.txt",
+      "bytes": 1972,
+      "sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "source_sha256": "b0d010b05f64e553ce5c6fb15a1f5ae049bc1d524ce8fa30a951f8c220cda893",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/prompts/simplicity-quality.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/prompts/simplicity-quality.txt",
+      "bytes": 2486,
+      "sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "source_sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/CROSS_EXPERIMENT.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/CROSS_EXPERIMENT.md",
+      "bytes": 6180,
+      "sha256": "ffff56aea3e846b793a92c12fd08d031fa646b04ea41e64f784a11b7ccef7b81",
+      "source_sha256": "ffff56aea3e846b793a92c12fd08d031fa646b04ea41e64f784a11b7ccef7b81",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/README.md",
+      "bytes": 2361,
+      "sha256": "4f3665d5396349d14a5d3101cdb816a0f7c44ba673dcd7a7dc8bf61dc4d15acd",
+      "source_sha256": "4f3665d5396349d14a5d3101cdb816a0f7c44ba673dcd7a7dc8bf61dc4d15acd",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/build_comparison_table.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/build_comparison_table.py",
+      "bytes": 1497,
+      "sha256": "b2edbfa06de68133c937eb48fde1ab63203ab535e3338585ebfffca70185426f",
+      "source_sha256": "b2edbfa06de68133c937eb48fde1ab63203ab535e3338585ebfffca70185426f",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/childishness-before-sft/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-before-sft/README.md",
+      "bytes": 413,
+      "sha256": "52a8e804d9192079feb6c581d918d81b7c6c42d04455a7256036f6e33b2c2e7b",
+      "source_sha256": "52a8e804d9192079feb6c581d918d81b7c6c42d04455a7256036f6e33b2c2e7b",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/childishness-before-sft/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-before-sft/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/childishness-only-1536/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-only-1536/README.md",
+      "bytes": 436,
+      "sha256": "fd4f85f4ddd3b024347e3984774c13b46daea00c95c9b1e418ff0bc8ef8d367a",
+      "source_sha256": "fd4f85f4ddd3b024347e3984774c13b46daea00c95c9b1e418ff0bc8ef8d367a",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/childishness-only-1536/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-only-1536/judge-rubric.txt",
+      "bytes": 5973,
+      "sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "source_sha256": "0dde6e30f6787a64ffa646eacbf6ad73c0e4ded655c1518680dbea4510e01a2c",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/childishness-quality-2560/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-quality-2560/README.md",
+      "bytes": 417,
+      "sha256": "60896b79d030cb1252e959997ada35e3bb9037061f3a3e9bc6452cc6bb2713ea",
+      "source_sha256": "60896b79d030cb1252e959997ada35e3bb9037061f3a3e9bc6452cc6bb2713ea",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/childishness-quality-2560/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/childishness-quality-2560/judge-rubric.txt",
+      "bytes": 1453,
+      "sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "source_sha256": "ca1e02cf40034d4e93c6ee5405f7a78ce48ab7ba11ac58c7230e4768cd49f06b",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/conciseness/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/conciseness/README.md",
+      "bytes": 401,
+      "sha256": "e047181b3b2e9242b63267bc3ff555ef2d5253601d77e5ce02a0bd11079a91c9",
+      "source_sha256": "e047181b3b2e9242b63267bc3ff555ef2d5253601d77e5ce02a0bd11079a91c9",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/conciseness/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/conciseness/judge-rubric.txt",
+      "bytes": 5597,
+      "sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "source_sha256": "feb4163107622af05230d24f0ad2a6fd69ad036298dd6a255111858d33ead218",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/cross-experiment-requirements.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/cross-experiment-requirements.txt",
+      "bytes": 412,
+      "sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+      "source_sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/cross-experiment.toml",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/cross-experiment.toml",
+      "bytes": 1843,
+      "sha256": "b6a0987a9adf2695d5985e06e43589edc293b6d78e292514f44fb00d1a35d05d",
+      "source_sha256": "b6a0987a9adf2695d5985e06e43589edc293b6d78e292514f44fb00d1a35d05d",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/erudition/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/erudition/README.md",
+      "bytes": 60,
+      "sha256": "31628fe54156d94131bcd0d418d259d3fe0cb9f1351ddd2bfd38cc12da78bb44",
+      "source_sha256": "31628fe54156d94131bcd0d418d259d3fe0cb9f1351ddd2bfd38cc12da78bb44",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/run_cross_evaluation.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/run_cross_evaluation.py",
+      "bytes": 317,
+      "sha256": "d68e08f671f65fea8622f30e8410fdb00327b23e3930e656cd9f1f2882b17acd",
+      "source_sha256": "d68e08f671f65fea8622f30e8410fdb00327b23e3930e656cd9f1f2882b17acd",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/run_evaluations.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/run_evaluations.py",
+      "bytes": 19945,
+      "sha256": "8df0ea766fd5f63e6f9a9ea893134dfb26922ca3635dcd74e9459b3482854f03",
+      "source_sha256": "8df0ea766fd5f63e6f9a9ea893134dfb26922ca3635dcd74e9459b3482854f03",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/simplicity/README.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/simplicity/README.md",
+      "bytes": 409,
+      "sha256": "7bf98d56dd3c5aa8e156551a0df4b62d6afebe880596b74f8caa3243e8d8c90a",
+      "source_sha256": "7bf98d56dd3c5aa8e156551a0df4b62d6afebe880596b74f8caa3243e8d8c90a",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/evaluations/simplicity/judge-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/evaluations/simplicity/judge-rubric.txt",
+      "bytes": 2486,
+      "sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "source_sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/pyproject.toml",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/pyproject.toml",
+      "bytes": 652,
+      "sha256": "759ede1392bfaea214955a3d0d8d52e2e4238571ad0c86adb0afa24ae71f9f0d",
+      "source_sha256": "759ede1392bfaea214955a3d0d8d52e2e4238571ad0c86adb0afa24ae71f9f0d",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/uv.lock",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/uv.lock",
+      "bytes": 236826,
+      "sha256": "e88bb8bb2fd991ac5d49015d0c164ec973dbaea5ce1488f194b8eb5187545b31",
+      "source_sha256": "e88bb8bb2fd991ac5d49015d0c164ec973dbaea5ce1488f194b8eb5187545b31",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/.config.example",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/.config.example",
+      "bytes": 4347,
+      "sha256": "5093ca4bbcfc4c0b5211455fbea5e46559d3a79eb6378c28100196547d638c9f",
+      "source_sha256": "5093ca4bbcfc4c0b5211455fbea5e46559d3a79eb6378c28100196547d638c9f",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/run.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/run.json",
+      "bytes": 9022,
+      "sha256": "42be116004254547772220ec287775bded1603d27bab7f7a396972acd035e4c1",
+      "source_sha256": "42be116004254547772220ec287775bded1603d27bab7f7a396972acd035e4c1",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/questions.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/questions.jsonl",
+      "bytes": 131249,
+      "sha256": "dbc25b1d331c107e6eef2c3068f50aba93a25390d3db5acde73c5443936147e0",
+      "source_sha256": "dbc25b1d331c107e6eef2c3068f50aba93a25390d3db5acde73c5443936147e0",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/status.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/status.json",
+      "bytes": 47,
+      "sha256": "e715d0c233b783dc8b7a059759dbe90304b2ef62bfb667a2ee5374e1266d7fd5",
+      "source_sha256": "e715d0c233b783dc8b7a059759dbe90304b2ef62bfb667a2ee5374e1266d7fd5",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/comparison.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/comparison.md",
+      "bytes": 979,
+      "sha256": "ce1a261a5b7239adf74db9d1ead996d464cb967f802b3c56f0c5aa55b2ad531a",
+      "source_sha256": "ce1a261a5b7239adf74db9d1ead996d464cb967f802b3c56f0c5aa55b2ad531a",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/comparison.csv",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/comparison.csv",
+      "bytes": 2144,
+      "sha256": "9b804fb2d2a3482fe37816fee8f25e9f92b919e37c3dc5986d2beae7594b43bc",
+      "source_sha256": "9b804fb2d2a3482fe37816fee8f25e9f92b919e37c3dc5986d2beae7594b43bc",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/comparison.tex",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/comparison.tex",
+      "bytes": 1024,
+      "sha256": "9c87e7e5a984122cb9700966937e6214373f107f9bde684fbd5d5fa65c7d569f",
+      "source_sha256": "9c87e7e5a984122cb9700966937e6214373f107f9bde684fbd5d5fa65c7d569f",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/comparison.summary.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/comparison.summary.json",
+      "bytes": 6815,
+      "sha256": "b18d487e60bfdf724c3f1805fb53db0c31d2d410cd85f809b3d9f1133596d384",
+      "source_sha256": "b18d487e60bfdf724c3f1805fb53db0c31d2d410cd85f809b3d9f1133596d384",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/comparison-paper.tex",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/comparison-paper.tex",
+      "bytes": 728,
+      "sha256": "bfa7bdbb2f0a981cb9a0d13d54fcfcf1fbfca304e9f5f00b403fefa8d707e954",
+      "source_sha256": "bfa7bdbb2f0a981cb9a0d13d54fcfcf1fbfca304e9f5f00b403fefa8d707e954",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/comparison-analysis.md",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/comparison-analysis.md",
+      "bytes": 2655,
+      "sha256": "f3e0861644c33fbf5b6cbb894c3a9292ce3dcc02a4c94060376f66942074b15d",
+      "source_sha256": "f3e0861644c33fbf5b6cbb894c3a9292ce3dcc02a4c94060376f66942074b15d",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/paired-results.csv",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/paired-results.csv",
+      "bytes": 178213,
+      "sha256": "39a23984ceb0283dae860b9e799cafccad8b12166dce640bb3fae0905185c57d",
+      "source_sha256": "39a23984ceb0283dae860b9e799cafccad8b12166dce640bb3fae0905185c57d",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/inputs/benchmark_responses.csv",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/benchmark_responses.csv",
+      "bytes": 271862,
+      "sha256": "30d4fbdd65334c8bf6a9e8992c5f2b4f88a02b9b2e1aaa6fb0f82c7eeef39d5a",
+      "source_sha256": "30d4fbdd65334c8bf6a9e8992c5f2b4f88a02b9b2e1aaa6fb0f82c7eeef39d5a",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/inputs/erudition-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/erudition-rubric.txt",
+      "bytes": 1870,
+      "sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "source_sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/inputs/experiment1_metrics.py",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/experiment1_metrics.py",
+      "bytes": 50315,
+      "sha256": "70d8e9cae378293fa0ee0941241fe0a3d9b5dd04c9eb0d3f443909ae46314979",
+      "source_sha256": "70d8e9cae378293fa0ee0941241fe0a3d9b5dd04c9eb0d3f443909ae46314979",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/inputs/metric-requirements.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/metric-requirements.txt",
+      "bytes": 412,
+      "sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+      "source_sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/inputs/simplicity-rubric.txt",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/simplicity-rubric.txt",
+      "bytes": 2486,
+      "sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "source_sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/generations/exp1_base.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/generations/exp1_base.jsonl",
+      "bytes": 117283,
+      "sha256": "61d1f1db7f5437426a908beec92441f456e5e859b6530c7c4153e6e6f769d216",
+      "source_sha256": "61d1f1db7f5437426a908beec92441f456e5e859b6530c7c4153e6e6f769d216",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/generations/exp1_erudite.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/generations/exp1_erudite.jsonl",
+      "bytes": 127305,
+      "sha256": "a47bbf9cc110fab8f9fe6264bc4fc060f8c1c87eadf33129434226926ba29d84",
+      "source_sha256": "a47bbf9cc110fab8f9fe6264bc4fc060f8c1c87eadf33129434226926ba29d84",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/generations/exp1_simple.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/generations/exp1_simple.jsonl",
+      "bytes": 113363,
+      "sha256": "5233fa78b56b3f5a78e1ce80edb5be4e695e08f59e10f849205916b4b3c14e53",
+      "source_sha256": "5233fa78b56b3f5a78e1ce80edb5be4e695e08f59e10f849205916b4b3c14e53",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/generations/exp2_base.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/generations/exp2_base.jsonl",
+      "bytes": 94635,
+      "sha256": "939f3e2ee9caa30ca0cd2fdbc73c18cab5899749f8a623a676c1b1fd3663d143",
+      "source_sha256": "939f3e2ee9caa30ca0cd2fdbc73c18cab5899749f8a623a676c1b1fd3663d143",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/generations/exp2_erudite.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/generations/exp2_erudite.jsonl",
+      "bytes": 115552,
+      "sha256": "533be7857fb665728aeea7abc209fef9cd60160d7face411e4a623c71f3c4517",
+      "source_sha256": "533be7857fb665728aeea7abc209fef9cd60160d7face411e4a623c71f3c4517",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/generations/exp2_simple.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/generations/exp2_simple.jsonl",
+      "bytes": 77400,
+      "sha256": "bccd5b242a7c8543ef609b918afcf339d5e7edc715815b1bffae21de7cf5b019",
+      "source_sha256": "bccd5b242a7c8543ef609b918afcf339d5e7edc715815b1bffae21de7cf5b019",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/metrics/legacy-reproduction.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/metrics/legacy-reproduction.json",
+      "bytes": 188215,
+      "sha256": "ea16baae12af2e6cd742cbfa96674a9b9aca3053106fed5f01aed1e7075f6727",
+      "source_sha256": "ea16baae12af2e6cd742cbfa96674a9b9aca3053106fed5f01aed1e7075f6727",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/metrics/runtime.json",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/metrics/runtime.json",
+      "bytes": 2361,
+      "sha256": "4ce4035ee4ac105c09177b0ef6253894886a6af5c029d66a71e0e20b793531b8",
+      "source_sha256": "4ce4035ee4ac105c09177b0ef6253894886a6af5c029d66a71e0e20b793531b8",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/metrics/scores.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/metrics/scores.jsonl",
+      "bytes": 191570,
+      "sha256": "f89b70f708099ebfcabbef06e08fd4cb806fc64475ba389ca7f01a53f53903a2",
+      "source_sha256": "f89b70f708099ebfcabbef06e08fd4cb806fc64475ba389ca7f01a53f53903a2",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/judgments/simplicity.scored.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/judgments/simplicity.scored.jsonl",
+      "bytes": 156296,
+      "sha256": "b3f7d9df41c030e589499eab887ccda14741cc56d9617e22db5b7bfe904d0973",
+      "source_sha256": "b3f7d9df41c030e589499eab887ccda14741cc56d9617e22db5b7bfe904d0973",
+      "redacted": false
+    },
+    {
+      "path": "avaliacao_cruzada/runs/cross-experiment-01/judgments/erudition.scored.jsonl",
+      "source": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/judgments/erudition.scored.jsonl",
+      "bytes": 161147,
+      "sha256": "2eafed95080fd1c2538e192b28e11c60bc85cd93fa066a219b0a145a5f322582",
+      "source_sha256": "2eafed95080fd1c2538e192b28e11c60bc85cd93fa066a219b0a145a5f322582",
+      "redacted": false
+    }
+  ],
+  "excluded": [
+    "credentials",
+    "Git metadata",
+    "Python environments",
+    "download caches",
+    "model and optimizer weights",
+    "training response journals",
+    "rendered outputs"
+  ],
+  "note": "Current working copies are preserved. Historical run metadata records actual settings; it does not assert that today's code defaults equal past run settings."
+}

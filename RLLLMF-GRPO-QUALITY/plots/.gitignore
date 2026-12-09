@@ -1,0 +1,7 @@
+# Generated experiment artifacts; keep scripts, manifest, and folder documentation tracked.
+**/*.png
+**/*.svg
+**/*.pdf
+**/*.csv
+**/summary.json
+**/status.json

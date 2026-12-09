@@ -1,0 +1,166 @@
+{
+  "settings": {
+    "root": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY",
+    "api": {
+      "anthropic_api_key_configured": true,
+      "hf_token_configured": false
+    },
+    "judge": {
+      "model": "claude-haiku-5-5",
+      "rubric_path": "prompts/erudition-quality.txt",
+      "score_name": "erudition",
+      "reward_mode": "quality_softplus",
+      "quality_baseline": 0.7,
+      "quality_softplus_center": 0.65,
+      "quality_softplus_sharpness": 21.972245773362193,
+      "quality_softplus_scale": 10.0,
+      "max_tokens": 2048,
+      "concurrency": 2,
+      "timeout_seconds": 90,
+      "max_retries": 2,
+      "max_requests": 10000,
+      "max_replacements_per_step": 16,
+      "cache_path": ".cache/judge.sqlite3"
+    },
+    "data": {
+      "repo_id": "allenai/sciq",
+      "revision": "main",
+      "train_file": "train",
+      "eval_file": "test",
+      "output_dir": "data/sciq-register",
+      "train_samples": 500,
+      "eval_samples": 100,
+      "max_prompt_tokens": 512
+    },
+    "training": {
+      "model": "LiquidAI/LFM3-1.7B",
+      "revision": "main",
+      "output_dir": "runs/lfm3-erudition-01",
+      "seed": 42,
+      "max_steps": 1024,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "constant",
+      "num_generations": 4,
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 16,
+      "max_completion_length": 4096,
+      "max_answer_tokens": 4096,
+      "enable_thinking": true,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "gradient_checkpointing": true,
+      "optimizer": "adamw_bnb_8bit",
+      "beta": 0.01,
+      "reference_cpu_offload_gib": 5.0,
+      "save_steps": 256,
+      "logging_steps": 1,
+      "trim_training_padding": true
+    },
+    "evaluation": {
+      "max_completion_length": 4096,
+      "max_answer_tokens": 4096,
+      "enable_thinking": true,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "cache_baseline": true,
+      "baseline_cache_path": ".cache/baseline.sqlite3"
+    },
+    "collection": {
+      "source_file": "alpaca_instructions/sft.json",
+      "output_dir": "data/childishness-sft",
+      "prompt_path": "prompts/generate-childishness.txt",
+      "pool_size": 500,
+      "examples_per_run": 100,
+      "max_tokens": 2048,
+      "concurrency": 2
+    },
+    "sft": {
+      "dataset_path": "data/childishness-sft/examples.jsonl",
+      "output_dir": "runs/lfm3-childishness-sft-01",
+      "num_train_epochs": 8,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "constant",
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 32,
+      "max_seq_length": 2048
+    }
+  },
+  "hardware": {
+    "torch": "2.10.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_gib": 15.48,
+    "bf16_supported": true
+  },
+  "language_parameters": 1728801536,
+  "all_language_parameters_trainable": true,
+  "resolved_model_revision": null,
+  "initial_model": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/initial_model",
+  "data": {
+    "eval": {
+      "source_file": "test",
+      "source_sha256": "fc05f414033fd2490d48d969d92aa83229bcfedcc92020fd7d09a769bec2fea3",
+      "selected": 100,
+      "requested": 100,
+      "duplicates": 0,
+      "too_long": 0
+    },
+    "train": {
+      "source_file": "train",
+      "source_sha256": "d97a87070ff95c86b178c22445d0392f0dbcddb998a3d432f20b3d761f22d257",
+      "selected": 500,
+      "requested": 500,
+      "duplicates": 0,
+      "too_long": 0
+    },
+    "repo_id": "allenai/sciq",
+    "revision": "main",
+    "tokenizer": "LiquidAI/LFM3-1.7B",
+    "tokenizer_revision": "main",
+    "max_prompt_tokens": 512,
+    "enable_thinking": true,
+    "seed": 42,
+    "collection_reservation": {
+      "path": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/childishness-sft/pool.jsonl",
+      "questions": 1000,
+      "sha256": "85e9cbb577a366526858d776b0d44453be4ba9da26b005f0b81735ffa53d17cd"
+    }
+  },
+  "smoke_test": false,
+  "resume": null,
+  "generation_kwargs": {},
+  "judge_rubric_sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98",
+  "reference_cpu_offload": {
+    "budget_gib": 5.0,
+    "offloaded_gib": 2.7319,
+    "offloaded_bytes": 2933310976,
+    "layer_names": [
+      "model.layers.23",
+      "model.layers.22",
+      "model.layers.21",
+      "model.layers.20",
+      "model.layers.19",
+      "model.layers.18",
+      "model.layers.17",
+      "model.layers.16",
+      "model.layers.15",
+      "model.layers.14",
+      "model.layers.13",
+      "model.layers.12",
+      "model.layers.11",
+      "model.layers.10",
+      "model.layers.9",
+      "model.layers.8",
+      "model.layers.7",
+      "model.layers.6",
+      "model.layers.5",
+      "model.layers.4",
+      "model.layers.3",
+      "model.layers.2",
+      "model.layers.1",
+      "model.layers.0"
+    ],
+    "reference_batches": 0,
+    "transfer_seconds": 1.031
+  }
+}

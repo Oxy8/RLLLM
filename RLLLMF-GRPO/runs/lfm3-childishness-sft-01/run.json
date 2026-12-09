@@ -1,0 +1,116 @@
+{
+  "stage": "sft",
+  "settings": {
+    "root": "/home/estevan/Ambientes/rlllmf",
+    "api": {
+      "anthropic_api_key_configured": true,
+      "hf_token_configured": false
+    },
+    "judge": {
+      "model": "claude-haiku-5-5",
+      "rubric_path": "prompts/childishness.txt",
+      "score_name": "childishness",
+      "max_tokens": 1024,
+      "concurrency": 2,
+      "timeout_seconds": 90,
+      "max_retries": 2,
+      "max_requests": 4096,
+      "cache_path": ".cache/judge.sqlite3"
+    },
+    "data": {
+      "repo_id": "tatsu-lab/alpaca_farm",
+      "revision": "main",
+      "train_file": "alpaca_instructions/unlabeled.json",
+      "eval_file": "alpaca_instructions/val.json",
+      "output_dir": "data/lfm3",
+      "train_samples": 5000,
+      "eval_samples": 100,
+      "max_prompt_tokens": 512
+    },
+    "training": {
+      "model": "LiquidAI/LFM3-1.7B",
+      "revision": "main",
+      "output_dir": "runs/lfm3-optimism",
+      "seed": 42,
+      "max_steps": 512,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "constant",
+      "num_generations": 4,
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 16,
+      "max_completion_length": 4096,
+      "max_answer_tokens": 1024,
+      "enable_thinking": true,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "gradient_checkpointing": true,
+      "optimizer": "adamw_bnb_8bit",
+      "beta": 0.01,
+      "reference_cpu_offload_gib": 5.0,
+      "save_steps": 128,
+      "logging_steps": 1
+    },
+    "evaluation": {
+      "max_completion_length": 4096,
+      "max_answer_tokens": 1024,
+      "enable_thinking": true,
+      "temperature": 0.0,
+      "top_p": 0.9,
+      "cache_baseline": true,
+      "baseline_cache_path": ".cache/baseline.sqlite3"
+    },
+    "collection": {
+      "source_file": "alpaca_instructions/sft.json",
+      "output_dir": "data/childishness-sft",
+      "prompt_path": "prompts/generate-childishness.txt",
+      "pool_size": 500,
+      "examples_per_run": 100,
+      "max_tokens": 2048,
+      "concurrency": 2
+    },
+    "sft": {
+      "dataset_path": "data/childishness-sft/examples.jsonl",
+      "output_dir": "runs/lfm3-childishness-sft-01",
+      "num_train_epochs": 2,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "constant",
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 16,
+      "max_seq_length": 2048
+    }
+  },
+  "hardware": {
+    "torch": "2.10.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_gib": 15.48,
+    "bf16_supported": true
+  },
+  "data": {
+    "examples": 500,
+    "max_sequence_tokens": 1083,
+    "mean_sequence_tokens": 170.562,
+    "supervised_tokens_per_epoch": 71078,
+    "completion_only_loss": true,
+    "teacher_system_prompt_included": false,
+    "thinking_targets_included": false,
+    "enable_thinking_in_sft_template": false,
+    "truncated_examples": 0,
+    "updates_per_epoch": 32,
+    "expected_optimizer_updates": 64,
+    "epochs": 2,
+    "learning_rate": 5e-06,
+    "source": {
+      "path": "/home/estevan/Ambientes/rlllmf/data/childishness-sft/examples.jsonl",
+      "sha256": "a25b51d6989c463072bdec5d09dea55c318d6e2d4adf9246846b3b64ab345588",
+      "examples": 500,
+      "prepared_rl_eval_overlap": 0
+    },
+    "output": "/home/estevan/Ambientes/rlllmf/runs/lfm3-childishness-sft-01"
+  },
+  "resume": null,
+  "snapshot_sha256": "a25b51d6989c463072bdec5d09dea55c318d6e2d4adf9246846b3b64ab345588",
+  "language_parameters": 1728801536,
+  "all_language_parameters_trainable": true,
+  "checkpoint_policy": "once per epoch, keep latest one; final export separately"
+}

@@ -1,0 +1,24 @@
+{
+  "eval": {
+    "source_file": "alpaca_instructions/val.json",
+    "source_sha256": "0e4091924cafa087a9cef3e66578c32d2589ad27ef8818e4ce0cd636ec6936ff",
+    "selected": 100,
+    "requested": 100,
+    "duplicates": 0,
+    "too_long": 0
+  },
+  "train": {
+    "source_file": "alpaca_instructions/unlabeled.json",
+    "source_sha256": "f5b093992641ab1fa73f993d98b02a8e6a2edcd1f9424414413d1a3c6e19c640",
+    "selected": 1000,
+    "requested": 1000,
+    "duplicates": 0,
+    "too_long": 0
+  },
+  "repo_id": "tatsu-lab/alpaca_farm",
+  "revision": "main",
+  "tokenizer": "Qwen/Qwen3.5-0.8B",
+  "tokenizer_revision": "main",
+  "max_prompt_tokens": 512,
+  "seed": 42
+}

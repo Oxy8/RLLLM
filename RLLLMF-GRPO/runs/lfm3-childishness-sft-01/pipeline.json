@@ -1,0 +1,41 @@
+{
+  "started_at": "2026-11-17T03:29:43.348400+00:00",
+  "status": "stopped",
+  "stages": [
+    {
+      "stage": "sft",
+      "output": "/home/estevan/Ambientes/rlllmf/runs/lfm3-childishness-sft-01",
+      "skip_complete": false,
+      "command": [
+        "/home/estevan/Ambientes/rlllmf/.venv/bin/python",
+        "-m",
+        "rlllmf",
+        "--config",
+        "/home/estevan/Ambientes/rlllmf/.config",
+        "sft",
+        "--output",
+        "/home/estevan/Ambientes/rlllmf/runs/lfm3-childishness-sft-01"
+      ]
+    },
+    {
+      "stage": "grpo",
+      "output": "/home/estevan/Ambientes/rlllmf/runs/lfm3-childishness-after-sft-01",
+      "skip_complete": false,
+      "command": [
+        "/home/estevan/Ambientes/rlllmf/.venv/bin/python",
+        "-m",
+        "rlllmf",
+        "--config",
+        "/home/estevan/Ambientes/rlllmf/.config",
+        "train",
+        "--output",
+        "/home/estevan/Ambientes/rlllmf/runs/lfm3-childishness-after-sft-01",
+        "--model",
+        "/home/estevan/Ambientes/rlllmf/runs/lfm3-childishness-sft-01/final"
+      ]
+    }
+  ],
+  "config_path": "/home/estevan/Ambientes/rlllmf/.config",
+  "active_stage": "grpo",
+  "finished_at": "2026-11-17T03:47:57.382490+00:00"
+}

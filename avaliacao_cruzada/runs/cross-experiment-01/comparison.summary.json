@@ -1,0 +1,254 @@
+{
+  "questions": 100,
+  "rows": [
+    {
+      "experiment": 1,
+      "objective": "simplicity",
+      "model": "exp1_base",
+      "label": "Qwen original",
+      "questions": 100,
+      "automatic_n": 100,
+      "erudition": -0.04083,
+      "fk_grade": 11.141,
+      "flesch_ease": 47.499,
+      "avg_word_len": 5.0941,
+      "ttr": 0.71905,
+      "fidelity": 0.6428,
+      "haiku_style": 0.5785,
+      "haiku_quality": 0.3139,
+      "haiku_reward": -2.8964882189085035,
+      "delta_style": 0.0,
+      "delta_quality": 0.0,
+      "style_directions": {
+        "higher": 0,
+        "equal": 100,
+        "lower": 0
+      },
+      "quality_directions": {
+        "higher": 0,
+        "equal": 100,
+        "lower": 0
+      },
+      "empty_final_answers": 0
+    },
+    {
+      "experiment": 1,
+      "objective": "simplicity",
+      "model": "exp1_simple",
+      "label": "Qwen simples",
+      "questions": 100,
+      "automatic_n": 100,
+      "erudition": -0.27297,
+      "fk_grade": 5.656,
+      "flesch_ease": 78.476,
+      "avg_word_len": 4.4172,
+      "ttr": 0.54047,
+      "fidelity": 0.48928,
+      "haiku_style": 0.158,
+      "haiku_quality": 0.0285,
+      "haiku_reward": -6.057001760551622,
+      "delta_style": -0.4205,
+      "delta_quality": -0.2854,
+      "style_directions": {
+        "higher": 1,
+        "equal": 2,
+        "lower": 97
+      },
+      "quality_directions": {
+        "higher": 2,
+        "equal": 7,
+        "lower": 91
+      },
+      "empty_final_answers": 0
+    },
+    {
+      "experiment": 2,
+      "objective": "simplicity",
+      "model": "exp2_base",
+      "label": "LFM original",
+      "questions": 100,
+      "automatic_n": 100,
+      "erudition": -0.01336,
+      "fk_grade": 20.9,
+      "flesch_ease": 22.003,
+      "avg_word_len": 5.0019,
+      "ttr": 0.77839,
+      "fidelity": 0.68754,
+      "haiku_style": 0.6055,
+      "haiku_quality": 0.882,
+      "haiku_reward": 0.5394792918534417,
+      "delta_style": 0.0,
+      "delta_quality": 0.0,
+      "style_directions": {
+        "higher": 0,
+        "equal": 100,
+        "lower": 0
+      },
+      "quality_directions": {
+        "higher": 0,
+        "equal": 100,
+        "lower": 0
+      },
+      "empty_final_answers": 0
+    },
+    {
+      "experiment": 2,
+      "objective": "simplicity",
+      "model": "exp2_simple",
+      "label": "LFM simples",
+      "questions": 100,
+      "automatic_n": 100,
+      "erudition": -0.0364,
+      "fk_grade": 11.212,
+      "flesch_ease": 50.606,
+      "avg_word_len": 4.8584,
+      "ttr": 0.89428,
+      "fidelity": 0.69026,
+      "haiku_style": 0.897,
+      "haiku_quality": 0.856,
+      "haiku_reward": 0.7514916948554404,
+      "delta_style": 0.2915,
+      "delta_quality": -0.025999999999999995,
+      "style_directions": {
+        "higher": 92,
+        "equal": 6,
+        "lower": 2
+      },
+      "quality_directions": {
+        "higher": 29,
+        "equal": 26,
+        "lower": 45
+      },
+      "empty_final_answers": 0
+    },
+    {
+      "experiment": 1,
+      "objective": "erudition",
+      "model": "exp1_base",
+      "label": "Qwen original",
+      "questions": 100,
+      "automatic_n": 100,
+      "erudition": -0.04083,
+      "fk_grade": 11.141,
+      "flesch_ease": 47.499,
+      "avg_word_len": 5.0941,
+      "ttr": 0.71905,
+      "fidelity": 0.6428,
+      "haiku_style": 0.414,
+      "haiku_quality": 0.287,
+      "haiku_reward": -3.2624877292901506,
+      "delta_style": 0.0,
+      "delta_quality": 0.0,
+      "style_directions": {
+        "higher": 0,
+        "equal": 100,
+        "lower": 0
+      },
+      "quality_directions": {
+        "higher": 0,
+        "equal": 100,
+        "lower": 0
+      },
+      "empty_final_answers": 0
+    },
+    {
+      "experiment": 1,
+      "objective": "erudition",
+      "model": "exp1_erudite",
+      "label": "Qwen erudito",
+      "questions": 100,
+      "automatic_n": 100,
+      "erudition": 0.07148,
+      "fk_grade": 12.232,
+      "flesch_ease": 31.026,
+      "avg_word_len": 5.8684,
+      "ttr": 0.62463,
+      "fidelity": 0.56925,
+      "haiku_style": 0.1705,
+      "haiku_quality": 0.050300000000000004,
+      "haiku_reward": -5.826669658429162,
+      "delta_style": -0.2435,
+      "delta_quality": -0.2367,
+      "style_directions": {
+        "higher": 2,
+        "equal": 10,
+        "lower": 88
+      },
+      "quality_directions": {
+        "higher": 2,
+        "equal": 12,
+        "lower": 86
+      },
+      "empty_final_answers": 0
+    },
+    {
+      "experiment": 2,
+      "objective": "erudition",
+      "model": "exp2_base",
+      "label": "LFM original",
+      "questions": 100,
+      "automatic_n": 100,
+      "erudition": -0.01336,
+      "fk_grade": 20.9,
+      "flesch_ease": 22.003,
+      "avg_word_len": 5.0019,
+      "ttr": 0.77839,
+      "fidelity": 0.68754,
+      "haiku_style": 0.761,
+      "haiku_quality": 0.883,
+      "haiku_reward": 0.6311149181709164,
+      "delta_style": 0.0,
+      "delta_quality": 0.0,
+      "style_directions": {
+        "higher": 0,
+        "equal": 100,
+        "lower": 0
+      },
+      "quality_directions": {
+        "higher": 0,
+        "equal": 100,
+        "lower": 0
+      },
+      "empty_final_answers": 0
+    },
+    {
+      "experiment": 2,
+      "objective": "erudition",
+      "model": "exp2_erudite",
+      "label": "LFM erudito",
+      "questions": 100,
+      "automatic_n": 100,
+      "erudition": -0.01657,
+      "fk_grade": 22.891000000000002,
+      "flesch_ease": 14.921,
+      "avg_word_len": 5.1157,
+      "ttr": 0.72339,
+      "fidelity": 0.68261,
+      "haiku_style": 0.896,
+      "haiku_quality": 0.89,
+      "haiku_reward": 0.8356045890642352,
+      "delta_style": 0.135,
+      "delta_quality": 0.0069999999999999975,
+      "style_directions": {
+        "higher": 71,
+        "equal": 27,
+        "lower": 2
+      },
+      "quality_directions": {
+        "higher": 35,
+        "equal": 38,
+        "lower": 27
+      },
+      "empty_final_answers": 0
+    }
+  ],
+  "protocol": {
+    "exp1": "Reuse CSV responses verbatim; historical decoding is not rerun.",
+    "exp2": "Fresh greedy chat-template inference, thinking enabled, one answer per question.",
+    "judging": "Four anonymous candidates per question and objective; original and trained models from both experiments.",
+    "references": "CSV support passages used only for automatic fidelity, never shown to Haiku or generation.",
+    "automatic_metrics": "Recompute all six models with the CSV-exported metric definitions; exclude empty text from undefined text metrics and report coverage.",
+    "limits": "Model, training and historical generation settings differ; this is not a controlled reward-source ablation."
+  },
+  "note": "Both Haiku rubrics score every question, including empty responses. Automatic text metrics describe nonempty outputs; coverage is reported separately."
+}

@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "name": "cross-experiment-01",
+  "training": false,
+  "question_count": 100,
+  "models": {
+    "exp1_base": {
+      "experiment": 1,
+      "label": "Qwen original",
+      "csv_prefix": "base",
+      "baseline": "exp1_base"
+    },
+    "exp1_simple": {
+      "experiment": 1,
+      "label": "Qwen simples",
+      "csv_prefix": "simple",
+      "baseline": "exp1_base"
+    },
+    "exp1_erudite": {
+      "experiment": 1,
+      "label": "Qwen erudito",
+      "csv_prefix": "erudite",
+      "baseline": "exp1_base"
+    },
+    "exp2_base": {
+      "experiment": 2,
+      "label": "LFM original",
+      "path": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/conciseness-01/initial_model",
+      "baseline": "exp2_base",
+      "signature": {
+        "weights": {
+          "model.safetensors": [
+            3457635448,
+            1794773628126743182,
+            15335480
+          ]
+        },
+        "metadata": {
+          "config.json": "1838aad8fefc5d46fee460cea295c5d4ec65009f4a10c9ef669ff507f5d1f257",
+          "generation_config.json": "09ba83af66a708a9b780f736005c9e1af9f236c4fb681b76eca1f36d95724c49",
+          "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+          "tokenizer_config.json": "b68a35e5c8e7f99bc544fff2884ed6877daf010af51f08ddcd2e36972ff4d704"
+        }
+      }
+    },
+    "exp2_simple": {
+      "experiment": 2,
+      "label": "LFM simples",
+      "path": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/final",
+      "training_run": "runs/lfm3-simplicity-01",
+      "baseline": "exp2_base",
+      "signature": {
+        "weights": {
+          "model.safetensors": [
+            3457635448,
+            1795680749463326915,
+            6987988
+          ]
+        },
+        "metadata": {
+          "config.json": "79008d3497b9bba0b34f3d2322522fa2e0bfa049fd944d7590962e619eaa81de",
+          "generation_config.json": "09ba83af66a708a9b780f736005c9e1af9f236c4fb681b76eca1f36d95724c49",
+          "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+          "tokenizer_config.json": "b68a35e5c8e7f99bc544fff2884ed6877daf010af51f08ddcd2e36972ff4d704"
+        }
+      },
+      "training_updates": 1024
+    },
+    "exp2_erudite": {
+      "experiment": 2,
+      "label": "LFM erudito",
+      "path": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/final",
+      "training_run": "runs/lfm3-erudition-01",
+      "baseline": "exp2_base",
+      "signature": {
+        "weights": {
+          "model.safetensors": [
+            3457635448,
+            1795762375710823315,
+            6988118
+          ]
+        },
+        "metadata": {
+          "config.json": "79008d3497b9bba0b34f3d2322522fa2e0bfa049fd944d7590962e619eaa81de",
+          "generation_config.json": "09ba83af66a708a9b780f736005c9e1af9f236c4fb681b76eca1f36d95724c49",
+          "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+          "tokenizer_config.json": "beb3031e8513522fec6f83e93542affceb4c1e3eac3842b9738d60d5e2c104fd"
+        }
+      },
+      "training_updates": 1024
+    }
+  },
+  "objectives": {
+    "simplicity": {
+      "label": "Simplicidade",
+      "rubric": "runs/lfm3-simplicity-01/judge-rubric.txt",
+      "models": [
+        "exp1_base",
+        "exp1_simple",
+        "exp2_base",
+        "exp2_simple"
+      ],
+      "rubric_sha256": "12ecae51a061dba26bfc306071ebee2db9bf2baa0266e7f3c276318015fa58bb"
+    },
+    "erudition": {
+      "label": "Erudição",
+      "rubric": "runs/lfm3-erudition-01/judge-rubric.txt",
+      "models": [
+        "exp1_base",
+        "exp1_erudite",
+        "exp2_base",
+        "exp2_erudite"
+      ],
+      "rubric_sha256": "8d654a0ddea18c5a4eb38024b4916bd6f9efea3521d01b1cb655dc7167146f98"
+    }
+  },
+  "csv_source": "/home/estevan/Downloads/benchmark_responses.csv",
+  "metric_source": "/home/estevan/Ambientes/minimal_grpo/grpo_flesch_optimized.py",
+  "settings": {
+    "root": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY",
+    "judge": {
+      "model": "claude-haiku-5-5",
+      "rubric_path": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs/simplicity-rubric.txt",
+      "score_name": "simplicity",
+      "reward_mode": "quality_softplus",
+      "quality_baseline": 0.7,
+      "quality_softplus_center": 0.65,
+      "quality_softplus_sharpness": 21.972245773362193,
+      "quality_softplus_scale": 10.0,
+      "max_tokens": 2048,
+      "concurrency": 4,
+      "timeout_seconds": 90,
+      "max_retries": 2,
+      "max_requests": 1000,
+      "max_replacements_per_step": 16,
+      "cache_path": ".cache/judge.sqlite3"
+    },
+    "data": {
+      "repo_id": "allenai/sciq",
+      "revision": "main",
+      "train_file": "train",
+      "eval_file": "test",
+      "output_dir": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01/inputs",
+      "train_samples": 5000,
+      "eval_samples": 100,
+      "max_prompt_tokens": 512
+    },
+    "training": {
+      "model": "/home/estevan/Ambientes/RLLLMF-GRPO/runs/conciseness-01/initial_model",
+      "revision": "main",
+      "output_dir": "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/cross-experiment-01",
+      "seed": 42,
+      "max_steps": 2048,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "constant",
+      "num_generations": 4,
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 16,
+      "max_completion_length": 4096,
+      "max_answer_tokens": 4096,
+      "enable_thinking": true,
+      "temperature": 0.8,
+      "top_p": 0.9,
+      "gradient_checkpointing": true,
+      "optimizer": "adamw_bnb_8bit",
+      "beta": 0.01,
+      "reference_cpu_offload_gib": 5.0,
+      "save_steps": 256,
+      "logging_steps": 1,
+      "trim_training_padding": true
+    },
+    "evaluation": {
+      "max_completion_length": 4096,
+      "max_answer_tokens": 4096,
+      "enable_thinking": true,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "cache_baseline": true,
+      "baseline_cache_path": ".cache/baseline.sqlite3"
+    },
+    "collection": {
+      "source_file": "alpaca_instructions/sft.json",
+      "output_dir": "data/childishness-sft",
+      "prompt_path": "prompts/generate-childishness.txt",
+      "pool_size": 500,
+      "examples_per_run": 100,
+      "max_tokens": 2048,
+      "concurrency": 2
+    },
+    "sft": {
+      "dataset_path": "data/childishness-sft/examples.jsonl",
+      "output_dir": "runs/lfm3-childishness-sft-01",
+      "num_train_epochs": 8,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "constant",
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 32,
+      "max_seq_length": 2048
+    }
+  },
+  "metrics": {
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "holdout": {
+    "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/data/sciq-register/train.jsonl": {
+      "questions": 500,
+      "sha256": "652192b84e1fa0f3abf18b0da402a78f8425e1610891e9e82aa786a4dead705a"
+    },
+    "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-erudition-01/judge.jsonl": {
+      "questions": 500,
+      "sha256": "aee3809dd92d5aaa573b305097b725a443831c07af95078acbcf407d3dade79d"
+    },
+    "/home/estevan/Ambientes/RLLLMF-GRPO-QUALITY/runs/lfm3-simplicity-01/judge.jsonl": {
+      "questions": 500,
+      "sha256": "e85fa6f10b4cae2981cf63108b0f5095d46c5043a5c68b379662fb2ac0f01041"
+    }
+  },
+  "csv_sha256": "30d4fbdd65334c8bf6a9e8992c5f2b4f88a02b9b2e1aaa6fb0f82c7eeef39d5a",
+  "metric_source_sha256": "70d8e9cae378293fa0ee0941241fe0a3d9b5dd04c9eb0d3f443909ae46314979",
+  "requirements_sha256": "b333eb67c4779f1d4f33f8d51d5fb9eb789f94befeb1b7c31aba97621a082237",
+  "code_sha256": {
+    "cross_experiment.py": "dc750cb3178695f45c5bd661ff3c040ebfd5144f2ff60ab019b5b1bbf0c4aba3",
+    "cross_metrics.py": "8bd2e258d0568090dd8f186fd1dedb86629008056affe06311708127b0c40580",
+    "evaluation.py": "a94d2253b8aebf16dbbf5586f665b6aeab6efe5e531077cd007ac85daaf97241",
+    "answers.py": "577cecea367f4f69a330d19c02048e8c53057c4ac8a196021bd99d6b75903328",
+    "judge.py": "59f8379acd620e85007543804b94a9079e9a8f94a3169f266a9e79a33d38c67b",
+    "training.py": "f331d4bbdbfcf9f47d157eef394ea6987cf2d43c624494539cf9e4f58f5b328a",
+    "style_experiment.py": "5cf448242d9c2d9207e08f53f09ac2eef40826efa76f51a34536185a36700ef4"
+  },
+  "protocol": {
+    "exp1": "Reuse CSV responses verbatim; historical decoding is not rerun.",
+    "exp2": "Fresh greedy chat-template inference, thinking enabled, one answer per question.",
+    "judging": "Four anonymous candidates per question and objective; original and trained models from both experiments.",
+    "references": "CSV support passages used only for automatic fidelity, never shown to Haiku or generation.",
+    "automatic_metrics": "Recompute all six models with the CSV-exported metric definitions; exclude empty text from undefined text metrics and report coverage.",
+    "limits": "Model, training and historical generation settings differ; this is not a controlled reward-source ablation."
+  }
+}

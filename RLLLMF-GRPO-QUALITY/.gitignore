@@ -1,0 +1,17 @@
+# Local credentials and Python environment.
+.config
+.venv
+# Generated data, downloaded models, run results and checkpoints.
+.cache/
+data/
+runs/
+# Python bytecode and tool caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+# Compiled paper, LaTeX intermediates, and figure audit exports.
+artigo_grpo_overleaf/build/
+# Local assembled source bundle (copies of the three experimental projects).
+codigo_experimentos/
+codigo_experimentos.zip
